@@ -1,4 +1,4 @@
-# 实测最快 30 个（实测 21 个，其余参考补齐）
+# 参考分前 30 个（参考分排序，非延迟排序）
 # Generated in-space by 免费节点订阅中心; conversion template adapted
 # from SubBoost (AGPL-3.0): https://github.com/SubBoost/subboost
 mixed-port: 7890
@@ -159,242 +159,64 @@ geox-url:
   mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb
   asn: https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb
 proxies:
-  - name: 日本3|@ripaojiedian
-    type: vless
-    server: 139.162.91.182
-    port: 443
-    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-      short-id: db1a5f5e
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: 🇺🇸US-137.184.89.151-0107
-    type: ss
-    server: 137.184.89.151
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 爱沙尼亚+V2CROSS.COM
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    udp: true
-    tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: 日本2|@ripaojiedian
-    type: vless
-    server: 139.162.91.247
-    port: 443
-    uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-      short-id: 536d7739
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: 美国3|@ripaojiedian
-    type: vless
-    server: 172.235.32.253
-    port: 443
-    uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-      short-id: ac184496
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: 🇮🇹IT-202.50.253.36-0140
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇮🇹IT-202.50.253.90-0171
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 美国1|@ripaojiedian
-    type: vless
-    server: 172.233.129.172
-    port: 443
-    uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-      short-id: 5818adc3
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: 🇬🇧GB-82.38.31.213-0158
-    type: ss
-    server: 82.38.31.213
-    port: 8080
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    udp: true
-  - name: 🇮🇹IT-202.50.253.99-0145
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇮🇹IT-202.50.253.63-0142
-    type: ss
-    server: 202.50.253.63
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
-    type: vless
-    server: 164.5.225.125
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    udp: true
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    client-fingerprint: firefox
-  - name: 台湾1|@ripaojiedian
+  - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
     type: trojan
-    server: zhilegelian444.bpca2026.top
-    port: 443
-    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-    sni: zhilegelian444.bpca2026.top
+    server: www.wto.org
+    port: 8443
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    sni: jiangjc.pages.dev
     udp: true
-  - client-fingerprint: chrome
-    name: "🏳[www.v2nodes.com] vless- #7"
-    network: ws
-    port: 443
-    server: cdn2.plumstatic.com
-    servername: cdn2.plumstatic.com
-    tls: true
-    type: vless
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    ws-opts:
-      headers:
-        Host: cdn2.plumstatic.com
-      path: /ws
-    udp: true
-  - client-fingerprint: chrome
-    name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-    network: ws
-    port: 443
-    server: cdn.plumstatic.com
-    servername: cdn.plumstatic.com
-    tls: true
-    type: vless
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    ws-opts:
-      headers:
-        Host: cdn.plumstatic.com
-      path: /ws
-    udp: true
-  - name: 日本4|@ripaojiedian
-    type: vless
-    server: 172.105.197.24
-    port: 443
-    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-    udp: true
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-      short-id: 772bef67
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - name: github.com/freefq - 美国Fastly全球Anycast节点 13
-    type: vmess
-    server: gov.uk
-    port: 443
-    uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: zheshiscp.com
-    network: ws
-    ws-opts:
-      path: /77848824
-      headers:
-        Host: zheshiscp.com
-  - name: github.com/freefq - 美国CloudFlare公司CDN节点 4
-    type: vmess
-    server: www.darkroom.lol
-    port: 8080
-    uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
-    alterId: 0
-    cipher: auto
-    udp: true
+    skip-cert-verify: true
     network: ws
     ws-opts:
       path: /
       headers:
-        Host: www.darkroom.lol
-  - name: "🏳[www.v2nodes.com] vless- #2"
+        Host: jiangjc.pages.dev
+  - name: 🇺🇸US_18|1.9MB/s
     type: vless
-    server: kozel.cc.cd
+    server: rrrrr.260920-006.ccwu.cc
     port: 443
-    uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
     udp: true
-    network: ws
-    ws-opts:
-      path: /118.151.222.66=17317fp=chromefp=chromesecurity=tls
-      headers:
-        Host: kozel.cc.cd
-  - alpn:
-      - h2
-    client-fingerprint: firefox
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
-    network: grpc
-    port: 443
-    server: shop-2pbd.sagereef.org
-    servername: shop-2pbd.sagereef.org
     tls: true
+    servername: rrrrr.260920-006.ccwu.cc
+    client-fingerprint: android
+  - name: 🇪🇸ES_1|1.8MB/s
     type: vless
-    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    server: demsnp.welnax.ir
+    port: 2087
+    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
     udp: true
+    tls: true
+    servername: demsnp.welnax.ir
+    client-fingerprint: chrome
+  - name: 🇪🇸ES_2|2.0MB/s
+    type: vless
+    server: demsnp.welnax.ir
+    port: 2087
+    uuid: 4b4c75c8-d676-5215-e937-512446a5638b
+    udp: true
+    tls: true
+    servername: demsnp.welnax.ir
+    client-fingerprint: ios
+  - name: 🇺🇸US_15|2.3MB/s
+    type: vless
+    server: ssss.22299999.xyz
+    port: 443
+    uuid: da988d4c-540f-4719-896e-a878812bad69
+    udp: true
+    tls: true
+    servername: ssss.22299999.xyz
+    client-fingerprint: android
+  - name: 🇺🇸US_19|2.2MB/s
+    type: vless
+    server: bb.1111-08.ccwu.cc
+    port: 443
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    udp: true
+    tls: true
+    servername: bb.1111-08.ccwu.cc
+    client-fingerprint: android
   - name: "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
     type: vless
     server: www.gov.se
@@ -406,89 +228,258 @@ proxies:
       path: /
       headers:
         Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-  - name: 罗马尼亚+V2CROSS.COM
-    type: hysteria2
-    server: big2.cf-data-sync.ru
+  - name: 🏁RELAY-104.21.91.112-5160
+    type: trojan
+    server: hk1.sanfen001.pics
     port: 443
-    password: a4b069f8-c87a-424a-a196-46743963f06c
+    password: 8800c518-e68a-4441-a45c-cd67855784c8
+    sni: hk1.sanfen001.pics
     udp: true
-    up: 10 Mbps
-    down: 100 Mbps
-    sni: big2.cf-data-sync.ru
-  - name: 美国+CloudFlare节点
+  - name: AutoAiVPN1557968
     type: vless
-    server: vless3.gem-audio2.us.ci
-    port: 443
-    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    server: courses.mftplus.qzz.io
+    port: 2096
+    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
     udp: true
     tls: true
-    servername: vless3.gem-audio2.us.ci
+    servername: courses.mftplus.qzz.io
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: courses.mftplus.qzz.io
+  - name: 🏁RELAY-104.18.8.83-1013
+    type: trojan
+    server: www.calmlunch.com
+    port: 443
+    password: humanity
+    sni: www.calmlunch.com
+    udp: true
+    network: ws
+    ws-opts:
+      path: /assignment
+      headers: {}
+  - name: 🏁RELAY-104.21.91.112-5165
+    type: trojan
+    server: kr2.sanfen001.pics
+    port: 443
+    password: 8800c518-e68a-4441-a45c-cd67855784c8
+    sni: kr1.sanfen001.pics
+    udp: true
+  - name: 🏁RELAY-141.193.213.20-1185
+    type: vmess
+    server: news.zoom.us
+    port: 8443
+    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.phonicsindia.mobi
+  - name: 🏁RELAY-104.18.42.163-0442
+    type: vmess
+    server: www.shopify.com
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: 🏁RELAY-104.26.13.31-1375
+    type: vmess
+    server: ip.sb
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: 🇺🇸 美国 | USA
+    type: vless
+    server: q0.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: q0.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: ☁️ Cloudflare 0664
+    type: trojan
+    server: floral-grass-aa1e.dianawpewpek1.workers.dev
+    port: 443
+    password: uFepQ5r4JSusbY
+    sni: floral-grass-aa1e.dianawpewpek1.workers.dev
+    udp: true
+    skip-cert-verify: true
     network: ws
     ws-opts:
       path: /
       headers: {}
-  - name: 新西兰+V2CROSS.COM
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: "罗马尼亚+V2CROSS.COM #2"
-    type: hysteria2
-    server: 89.40.70.197
+  - name: "🇺🇸 美国 | USA #2"
+    type: vless
+    server: q9.w-9.de5.net
     port: 443
-    password: a4b069f8-c87a-424a-a196-46743963f06c
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
     udp: true
-    up: 10 Mbps
-    down: 100 Mbps
-    sni: big2.cf-data-sync.ru
-  - name: "新西兰+V2CROSS.COM #2"
-    type: ss
-    server: 202.50.253.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: "@VPsave #2"
-    type: hysteria2
-    server: dc1.evilnet.lat
+    tls: true
+    servername: q9.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: 🏁RELAY-104.16.73.213-1081
+    type: trojan
+    server: ip.myip2.qzz.io
     port: 443
-    password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+    password: humanity
+    sni: www.ignitelimit.com
     udp: true
-    up: 10 Mbps
-    down: 100 Mbps
-    sni: dc1.evilnet.lat
-  - name: 🇺🇸 美国 | USA 4
-    type: hysteria2
-    server: 179.254.186.152
+    network: ws
+    ws-opts:
+      path: /assignment
+      headers: {}
+  - name: 🇺🇸US-169.197.143.223-0214
+    type: vmess
+    server: avgobeat.org
+    port: 443
+    uuid: ee716238-0808-4db5-a6be-145dab475114
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: avgobeat.org
+  - name: 🏁RELAY-104.21.91.112-5163
+    type: trojan
+    server: jp2.sanfen001.pics
+    port: 443
+    password: 8800c518-e68a-4441-a45c-cd67855784c8
+    sni: jp1.sanfen001.pics
+    udp: true
+  - name: "🇺🇸 美国 | USA #3"
+    type: vless
+    server: b7.c0-8.ccwu.cc
+    port: 443
+    uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+    udp: true
+    tls: true
+    servername: b7.c0-8.ccwu.cc
+    client-fingerprint: android
+    network: xhttp
+  - name: "🇺🇸 美国 | USA #12"
+    type: vless
+    server: hhh-73a.pages.dev
+    port: 443
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    udp: true
+    tls: true
+    servername: hhh-73a.pages.dev
+    network: ws
+    ws-opts:
+      path: /fp=chrome
+      headers:
+        Host: hhh-73a.pages.dev
+  - name: 🏁RELAY-104.20.28.74-1374
+    type: vmess
+    server: icook.tw
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🇺🇸 美国 | USA #4"
+    type: vless
+    server: t9.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: t9.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: "🇺🇸 美国 | USA #5"
+    type: vless
+    server: n1.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: n1.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: "🇺🇸 美国 | USA #6"
+    type: vless
+    server: r7.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: r7.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: vless-2119121911
+    network: ws
+    port: 80
+    server: aisplay.ais.co.th
+    type: vless
+    udp: true
+    uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  - name: "🇺🇸 美国 | USA #7"
+    type: vless
+    server: q4.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: q4.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: 🏁RELAY-172.64.155.209-0680
+    type: vmess
+    server: chatgpt.com
     port: 8443
-    password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+    alterId: 0
+    cipher: auto
     udp: true
-    up: 10 Mbps
-    down: 100 Mbps
-    sni: portal-702s5.tokmods.top
-    skip-cert-verify: true
-    obfs: salamander
-    obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
-    type: hysteria2
-    server: 54.213.89.22
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: v2ray1.dozapp.xyz
+  - name: "🇺🇸 美国 | USA #8"
+    type: vless
+    server: n3.20260926-0x.ccwu.cc
     port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+    uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
     udp: true
-    up: 10 Mbps
-    down: 100 Mbps
-    sni: vk.com
-    skip-cert-verify: true
-  - name: "@OutlineReleasedKey"
-    type: hysteria2
-    server: 91.211.27.231
-    port: 42848
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    udp: true
-    up: 10 Mbps
-    down: 100 Mbps
+    tls: true
+    servername: n3.20260926-0x.ccwu.cc
+    client-fingerprint: android
+    network: xhttp
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -496,72 +487,72 @@ proxy-groups:
       - ⚡ 自动选择
       - DIRECT
       - REJECT
-      - 日本3|@ripaojiedian
-      - 🇺🇸US-137.184.89.151-0107
-      - 爱沙尼亚+V2CROSS.COM
-      - 日本2|@ripaojiedian
-      - 美国3|@ripaojiedian
-      - 🇮🇹IT-202.50.253.36-0140
-      - 🇮🇹IT-202.50.253.90-0171
-      - 美国1|@ripaojiedian
-      - 🇬🇧GB-82.38.31.213-0158
-      - 🇮🇹IT-202.50.253.99-0145
-      - 🇮🇹IT-202.50.253.63-0142
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
-      - 台湾1|@ripaojiedian
-      - "🏳[www.v2nodes.com] vless- #7"
-      - 🇸🇬[www.v2nodes.com] vless-SG-1...
-      - 日本4|@ripaojiedian
-      - github.com/freefq - 美国Fastly全球Anycast节点 13
-      - github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - "🏳[www.v2nodes.com] vless- #2"
-      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
+      - 🇺🇸US_18|1.9MB/s
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇺🇸US_19|2.2MB/s
       - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 罗马尼亚+V2CROSS.COM
-      - 美国+CloudFlare节点
-      - 新西兰+V2CROSS.COM
-      - "罗马尼亚+V2CROSS.COM #2"
-      - "新西兰+V2CROSS.COM #2"
-      - "@VPsave #2"
-      - 🇺🇸 美国 | USA 4
-      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-      - "@OutlineReleasedKey"
+      - 🏁RELAY-104.21.91.112-5160
+      - AutoAiVPN1557968
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-104.21.91.112-5165
+      - 🏁RELAY-141.193.213.20-1185
+      - 🏁RELAY-104.18.42.163-0442
+      - 🏁RELAY-104.26.13.31-1375
+      - 🇺🇸 美国 | USA
+      - ☁️ Cloudflare 0664
+      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.16.73.213-1081
+      - 🇺🇸US-169.197.143.223-0214
+      - 🏁RELAY-104.21.91.112-5163
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #12"
+      - 🏁RELAY-104.20.28.74-1374
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇺🇸 美国 | USA #6"
+      - vless-2119121911
+      - "🇺🇸 美国 | USA #7"
+      - 🏁RELAY-172.64.155.209-0680
+      - "🇺🇸 美国 | USA #8"
   - name: ⚡ 自动选择
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     lazy: false
     proxies:
-      - 日本3|@ripaojiedian
-      - 🇺🇸US-137.184.89.151-0107
-      - 爱沙尼亚+V2CROSS.COM
-      - 日本2|@ripaojiedian
-      - 美国3|@ripaojiedian
-      - 🇮🇹IT-202.50.253.36-0140
-      - 🇮🇹IT-202.50.253.90-0171
-      - 美国1|@ripaojiedian
-      - 🇬🇧GB-82.38.31.213-0158
-      - 🇮🇹IT-202.50.253.99-0145
-      - 🇮🇹IT-202.50.253.63-0142
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
-      - 台湾1|@ripaojiedian
-      - "🏳[www.v2nodes.com] vless- #7"
-      - 🇸🇬[www.v2nodes.com] vless-SG-1...
-      - 日本4|@ripaojiedian
-      - github.com/freefq - 美国Fastly全球Anycast节点 13
-      - github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - "🏳[www.v2nodes.com] vless- #2"
-      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
+      - 🇺🇸US_18|1.9MB/s
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇺🇸US_19|2.2MB/s
       - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 罗马尼亚+V2CROSS.COM
-      - 美国+CloudFlare节点
-      - 新西兰+V2CROSS.COM
-      - "罗马尼亚+V2CROSS.COM #2"
-      - "新西兰+V2CROSS.COM #2"
-      - "@VPsave #2"
-      - 🇺🇸 美国 | USA 4
-      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-      - "@OutlineReleasedKey"
+      - 🏁RELAY-104.21.91.112-5160
+      - AutoAiVPN1557968
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-104.21.91.112-5165
+      - 🏁RELAY-141.193.213.20-1185
+      - 🏁RELAY-104.18.42.163-0442
+      - 🏁RELAY-104.26.13.31-1375
+      - 🇺🇸 美国 | USA
+      - ☁️ Cloudflare 0664
+      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.16.73.213-1081
+      - 🇺🇸US-169.197.143.223-0214
+      - 🏁RELAY-104.21.91.112-5163
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #12"
+      - 🏁RELAY-104.20.28.74-1374
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇺🇸 美国 | USA #6"
+      - vless-2119121911
+      - "🇺🇸 美国 | USA #7"
+      - 🏁RELAY-172.64.155.209-0680
+      - "🇺🇸 美国 | USA #8"
   - name: 🛑 广告拦截
     type: select
     proxies:
@@ -575,36 +566,36 @@ proxy-groups:
       - REJECT
       - 🚀 节点选择
       - ⚡ 自动选择
-      - 日本3|@ripaojiedian
-      - 🇺🇸US-137.184.89.151-0107
-      - 爱沙尼亚+V2CROSS.COM
-      - 日本2|@ripaojiedian
-      - 美国3|@ripaojiedian
-      - 🇮🇹IT-202.50.253.36-0140
-      - 🇮🇹IT-202.50.253.90-0171
-      - 美国1|@ripaojiedian
-      - 🇬🇧GB-82.38.31.213-0158
-      - 🇮🇹IT-202.50.253.99-0145
-      - 🇮🇹IT-202.50.253.63-0142
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
-      - 台湾1|@ripaojiedian
-      - "🏳[www.v2nodes.com] vless- #7"
-      - 🇸🇬[www.v2nodes.com] vless-SG-1...
-      - 日本4|@ripaojiedian
-      - github.com/freefq - 美国Fastly全球Anycast节点 13
-      - github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - "🏳[www.v2nodes.com] vless- #2"
-      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
+      - 🇺🇸US_18|1.9MB/s
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇺🇸US_19|2.2MB/s
       - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 罗马尼亚+V2CROSS.COM
-      - 美国+CloudFlare节点
-      - 新西兰+V2CROSS.COM
-      - "罗马尼亚+V2CROSS.COM #2"
-      - "新西兰+V2CROSS.COM #2"
-      - "@VPsave #2"
-      - 🇺🇸 美国 | USA 4
-      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-      - "@OutlineReleasedKey"
+      - 🏁RELAY-104.21.91.112-5160
+      - AutoAiVPN1557968
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-104.21.91.112-5165
+      - 🏁RELAY-141.193.213.20-1185
+      - 🏁RELAY-104.18.42.163-0442
+      - 🏁RELAY-104.26.13.31-1375
+      - 🇺🇸 美国 | USA
+      - ☁️ Cloudflare 0664
+      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.16.73.213-1081
+      - 🇺🇸US-169.197.143.223-0214
+      - 🏁RELAY-104.21.91.112-5163
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #12"
+      - 🏁RELAY-104.20.28.74-1374
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇺🇸 美国 | USA #6"
+      - vless-2119121911
+      - "🇺🇸 美国 | USA #7"
+      - 🏁RELAY-172.64.155.209-0680
+      - "🇺🇸 美国 | USA #8"
   - name: 🔒 国内服务
     type: select
     proxies: *a1
@@ -615,36 +606,36 @@ proxy-groups:
       - ⚡ 自动选择
       - DIRECT
       - REJECT
-      - 日本3|@ripaojiedian
-      - 🇺🇸US-137.184.89.151-0107
-      - 爱沙尼亚+V2CROSS.COM
-      - 日本2|@ripaojiedian
-      - 美国3|@ripaojiedian
-      - 🇮🇹IT-202.50.253.36-0140
-      - 🇮🇹IT-202.50.253.90-0171
-      - 美国1|@ripaojiedian
-      - 🇬🇧GB-82.38.31.213-0158
-      - 🇮🇹IT-202.50.253.99-0145
-      - 🇮🇹IT-202.50.253.63-0142
-      - "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
-      - 台湾1|@ripaojiedian
-      - "🏳[www.v2nodes.com] vless- #7"
-      - 🇸🇬[www.v2nodes.com] vless-SG-1...
-      - 日本4|@ripaojiedian
-      - github.com/freefq - 美国Fastly全球Anycast节点 13
-      - github.com/freefq - 美国CloudFlare公司CDN节点 4
-      - "🏳[www.v2nodes.com] vless- #2"
-      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
+      - 🇺🇸US_18|1.9MB/s
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇺🇸US_19|2.2MB/s
       - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 罗马尼亚+V2CROSS.COM
-      - 美国+CloudFlare节点
-      - 新西兰+V2CROSS.COM
-      - "罗马尼亚+V2CROSS.COM #2"
-      - "新西兰+V2CROSS.COM #2"
-      - "@VPsave #2"
-      - 🇺🇸 美国 | USA 4
-      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-      - "@OutlineReleasedKey"
+      - 🏁RELAY-104.21.91.112-5160
+      - AutoAiVPN1557968
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-104.21.91.112-5165
+      - 🏁RELAY-141.193.213.20-1185
+      - 🏁RELAY-104.18.42.163-0442
+      - 🏁RELAY-104.26.13.31-1375
+      - 🇺🇸 美国 | USA
+      - ☁️ Cloudflare 0664
+      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.16.73.213-1081
+      - 🇺🇸US-169.197.143.223-0214
+      - 🏁RELAY-104.21.91.112-5163
+      - "🇺🇸 美国 | USA #3"
+      - "🇺🇸 美国 | USA #12"
+      - 🏁RELAY-104.20.28.74-1374
+      - "🇺🇸 美国 | USA #4"
+      - "🇺🇸 美国 | USA #5"
+      - "🇺🇸 美国 | USA #6"
+      - vless-2119121911
+      - "🇺🇸 美国 | USA #7"
+      - 🏁RELAY-172.64.155.209-0680
+      - "🇺🇸 美国 | USA #8"
   - name: 🐟 漏网之鱼
     type: select
     proxies: *a2
