@@ -1,0 +1,58 @@
+name: Update free nodes (auto test + publish)
+
+# Runs every 4 hours (UTC), on manual dispatch, and whenever this workflow
+# or the script itself is pushed (so the first push triggers a first run).
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-nodes.yml"
+      - "scripts/update_nodes.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install pyyaml
+
+      - name: Download Mihomo v1.19.26
+        run: |
+          curl -sL -o /tmp/mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.26/mihomo-linux-amd64-v1.19.26.gz
+          gzip -d -f /tmp/mihomo.gz
+          chmod +x /tmp/mihomo
+          /tmp/mihomo -v
+
+      - name: Fetch sources, test all nodes, generate files
+        env:
+          MIHOMO_BIN: /tmp/mihomo
+        run: python3 scripts/update_nodes.py
+
+      - name: Validate generated configs with Mihomo
+        run: |
+          for f in all.yaml fastest.yaml chatgpt.yaml; do /tmp/mihomo -t -f "$f"; done
+          python3 -c "import yaml, json; [yaml.safe_load(open(f)) for f in ['all.yaml','fastest.yaml','chatgpt.yaml']]; print('yaml parse ok'); print(json.load(open('stats.json'))['stats'])"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "nodes-bot"
+          git config user.email "nodes-bot@users.noreply.github.com"
+          git add all.yaml fastest.yaml chatgpt.yaml index.html README.md stats.json
+          if git diff --cached --quiet; then
+            echo "no changes, nothing to commit"
+          else
+            git commit -m "auto-update nodes $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
