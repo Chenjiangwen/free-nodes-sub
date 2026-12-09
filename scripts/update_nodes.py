@@ -32,6 +32,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 import yaml
+from concurrent.futures import ThreadPoolExecutor
 
 REPO_RAW_BASE = "https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main"
 TEST_URL = "https://www.gstatic.com/generate_204"
@@ -576,10 +577,57 @@ async def tcp_probe(nodes):
     return alive
 
 
+def _delay_via_api(name, url, timeout_ms=5000):
+    """GET /proxies/{name}/delay — returns delay ms, or None on failure.
+
+    Verified 2026-12-09 against Mihomo v1.19.26: a working proxy returns
+    {"delay": 75}, a dead one returns {"message": "An error occurred in
+    the delay test"} (HTTP 500)."""
+    qname = urllib.parse.quote(name, safe="")
+    qurl = urllib.parse.quote(url, safe="")
+    api = (f"http://127.0.0.1:9090/proxies/{qname}/delay"
+           f"?timeout={timeout_ms}&url={qurl}")
+    try:
+        # NOTE: Mihomo (Meta) uses GET for the delay endpoint (older Clash
+        # used PUT, which now returns HTTP 405 "Method Not Allowed").
+        req = urllib.request.Request(api, method="GET",
+                                     headers={"User-Agent": "nodes-bot"})
+        with urllib.request.urlopen(req, timeout=timeout_ms / 1000 + 10) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        d = data.get("delay")
+        if isinstance(d, int) and d > 0:
+            return d
+        return None
+    except Exception:
+        return None
+
+
 def mihomo_test(alive, workdir):
-    """Measure real proxy latency with Mihomo url-test. Returns {name: delay_ms}.
-    Falls back to {} (caller then uses TCP ms) if Mihomo is unavailable or the
-    test config fails validation."""
+    """Measure real proxy latency with Mihomo's per-proxy delay API.
+
+    Returns ({name: delay_ms}, name_to_node).
+
+    Root cause of the 0/2000 failure in run #2 (verified 2026-12-09 with
+    Mihomo v1.19.26, from source code + a live experiment with a
+    known-good proxy):
+    - The old code put all proxies in one url-test group and polled the
+      group's member history for up to 300 s, assuming periodic re-tests.
+    - Mihomo url-test groups default to lazy=true (parser.go:
+      `groupOption := GroupCommonOption{Lazy: true}`), so the group tests
+      exactly ONCE at startup; every later 30 s tick is skipped
+      ("Skip once health check because we are lazy", seen in debug log).
+    - The single startup round runs before Mihomo is ready and fails every
+      proxy instantly (delay 65535 -> history 0), including a known-good
+      proxy that scored 75 ms via the delay API 3 s later.
+    - On top of that the health-check concurrency is capped at 10
+      (healthcheck.go: b.SetLimit(10)), so a 2000-proxy round would take
+      ~1000 s anyway, far beyond the 300 s poll deadline.
+    Fix: do not rely on the group health check at all. Call the per-proxy
+    delay API directly (verified working), in parallel, after waiting for
+    Mihomo's API to answer. A failed test returns an error, never a
+    fake delay, so a 0 result after this fix would mean the proxies
+    really are all dead (or the runner cannot reach the test URL).
+    """
     capped = alive[:MAX_MIHOMO]
     truncated = len(alive) - len(capped)
     if truncated > 0:
@@ -600,6 +648,8 @@ def mihomo_test(alive, workdir):
         proxies.append(p)
         names.append(nm)
         name_to_node[nm] = n
+    # No proxy-groups: the delay API tests each proxy directly, so no
+    # url-test group (and its lazy startup-only health check) is needed.
     cfg = {
         "mixed-port": 7890, "allow-lan": False, "mode": "rule", "log-level": "warning",
         "ipv6": False, "unified-delay": True, "tcp-concurrent": True,
@@ -607,9 +657,7 @@ def mihomo_test(alive, workdir):
         "dns": {"enable": True, "listen": "127.0.0.1:5335", "enhanced-mode": "fake-ip",
                 "nameserver": ["8.8.8.8", "1.1.1.1"]},
         "proxies": proxies,
-        "proxy-groups": [{"name": "TEST", "type": "url-test", "url": TEST_URL,
-                          "interval": 30, "timeout": 5, "tolerance": 0, "proxies": names}],
-        "rules": ["MATCH,TEST"],
+        "rules": ["MATCH,DIRECT"],
     }
     os.makedirs(workdir, exist_ok=True)
     cfg_path = os.path.join(workdir, "config.yaml")
@@ -618,9 +666,6 @@ def mihomo_test(alive, workdir):
         return {}, {}
     # Validate config; if one bad proxy fails the whole file, drop it and retry
     # (max 100 retries) so a single bad node can't kill the real-latency stage.
-    # (2026-12-09 root cause: 52 ss nodes with unknown/garbage ciphers failed
-    # validation and the old 5-retry cap gave up; sanitize() now filters them
-    # upfront, this higher cap is belt-and-braces.)
     for attempt in range(101):
         with open(cfg_path, "w", encoding="utf-8") as f:
             yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
@@ -635,8 +680,6 @@ def mihomo_test(alive, workdir):
             bad_idx = int(m.group(1))
             if 0 <= bad_idx < len(cfg["proxies"]):
                 bad = cfg["proxies"].pop(bad_idx)
-                # proxy-groups[0]["proxies"] IS the `names` list object; one pop updates both
-                cfg["proxy-groups"][0]["proxies"].pop(bad_idx)
                 name_to_node.pop(bad.get("name"), None)
                 log(f"dropping invalid proxy {bad_idx}: {bad.get('name')} ({bad.get('type')})")
                 continue
@@ -649,28 +692,56 @@ def mihomo_test(alive, workdir):
                             stdout=log_file, stderr=subprocess.STDOUT)
     delays = {}
     try:
-        deadline = time.time() + 300
-        while time.time() < deadline:
-            time.sleep(10)
+        # Wait for the REST API to answer before testing anything: the old
+        # code's startup health-check round failed every proxy because it
+        # ran before Mihomo was ready.
+        ready = False
+        for _ in range(30):
+            time.sleep(1)
             try:
-                req = urllib.request.Request("http://127.0.0.1:9090/proxies",
+                req = urllib.request.Request("http://127.0.0.1:9090/version",
                                              headers={"User-Agent": "nodes-bot"})
-                with urllib.request.urlopen(req, timeout=10) as r:
-                    data = json.loads(r.read().decode("utf-8"))
+                with urllib.request.urlopen(req, timeout=5) as r:
+                    if r.status == 200:
+                        ready = True
+                        break
             except Exception:
                 continue
-            got = 0
-            for nm in names:
-                entry = data.get("proxies", {}).get(nm) or {}
-                hist = entry.get("history") or []
-                if hist:
-                    d = hist[-1].get("delay")
-                    if d is not None and d > 0:
-                        delays[nm] = int(d)
-                        got += 1
-            log(f"Mihomo url-test progress: {got}/{len(names)} delays collected")
-            if got >= max(1, int(len(names) * 0.9)):
+        if not ready:
+            log("Mihomo REST API never answered; skipping real-latency test")
+            return {}, {}
+        time.sleep(2)
+        # Control check: can the runner itself reach the test URL directly?
+        # If not, a 0 result would be a runner-egress problem, not dead nodes.
+        try:
+            req = urllib.request.Request(TEST_URL, headers={"User-Agent": "nodes-bot"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                log(f"control: runner reaches {TEST_URL} directly, HTTP {r.status}")
+        except Exception as e:
+            log(f"control: runner CANNOT reach {TEST_URL} directly: {e}")
+        # Test every proxy via the delay API, in parallel.
+        test_urls = [TEST_URL, "https://cp.cloudflare.com/generate_204"]
+        for url_i, test_url in enumerate(test_urls):
+            if delays:
                 break
+            if url_i > 0:
+                log(f"first test URL gave 0 delays; retrying all with fallback {test_url}")
+            done = [0]
+            total = len(names)
+            with ThreadPoolExecutor(max_workers=40) as ex:
+                futs = {ex.submit(_delay_via_api, nm, test_url): nm for nm in names}
+                for fut in futs:
+                    nm = futs[fut]
+                    try:
+                        d = fut.result()
+                    except Exception:
+                        d = None
+                    if d:
+                        delays[nm] = int(d)
+                    done[0] += 1
+                    if done[0] % 250 == 0 or done[0] == total:
+                        log(f"Mihomo delay-API progress ({test_url}): {done[0]}/{total} tested, {len(delays)} working")
+            log(f"Mihomo delay-API pass {url_i + 1} ({test_url}): {len(delays)}/{total} working")
     finally:
         proc.terminate()
         try:
@@ -678,6 +749,13 @@ def mihomo_test(alive, workdir):
         except Exception:
             proc.kill()
         log_file.close()
+    if not delays:
+        try:
+            with open(os.path.join(workdir, "mihomo.log"), encoding="utf-8", errors="replace") as f:
+                tail = f.read()[-2000:]
+            log("Mihomo log tail (for diagnosis):\n" + tail)
+        except Exception:
+            pass
     return delays, name_to_node
 
 
