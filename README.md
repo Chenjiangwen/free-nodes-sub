@@ -1,56 +1,54 @@
 # 免费节点订阅中心
 
-更新时间：2026-12-09 15:42 CST（上次检测：2026-12-09 15:42:40 CST）｜数据来源：免费节点订阅中心 Space，12 个公开免费订阅源，候选 10,320 个节点，保留参考分前 1000 个。
+实测时间：2026-12-09 17:09 CST｜测试方：用户本机 Clash Verge（中国本地实测，非服务器侧参考分）
 
 ## 订阅链接（Clash Meta 可直接导入，匿名访问无需登录）
 
-- 全部节点（1000 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml)
-- 参考分前 30 个（参考分排序，非延迟排序）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml)
-- ChatGPT 地区推测可用（1000 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml)
+- 全部实测可用节点（365 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml)
+- 实测最快 30 个（本机实测延迟最低）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml)
+- ChatGPT 实测可用（342 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml)
 
 ## 数据说明
 
-- 只做参考检测（域名解析、服务器国家、域名 HTTPS 可达性/耗时、参考分），不直连测速；延迟请在 Clash Meta 的代理页本地测速后选择。
-- “参考分前 30 个”按参考分排序，不是实测延迟排序。
+- 本次在用户本机（Mac，Clash Verge）实测全部 1003 个节点：先用 gstatic generate_204 直连测速（超时 5 秒），365 个可用；再对可用节点实测 ChatGPT（chatgpt.com），342 个可用。延迟为中国本地实测。
+- 延迟范围 86–790 ms，中位数 307 ms，p90 354 ms。存活率：SS 181/261、VLESS 80/286、VMess 69/235、Hysteria2 23/71、Trojan 3/76、Socks5 8/9、HTTP 1/62。
+- “实测最快 30 个”按本机实测 gstatic 延迟从低到高排；其中 2 个 ChatGPT 实测不通（hysteria2-1827145159、ss- #10）。
 - hysteria / hysteria2 的 up / down 为默认值（10 Mbps / 100 Mbps），不是实测带宽，仅为满足 Clash 配置格式要求。
-- 解锁（ChatGPT / Gemini / YouTube）为地区推测，未做实测；全部 1000 个节点地区推测均可用。
-- HTTPS 参考耗时是域名 HTTPS 可达性探测的耗时，不是节点延迟；无域名的 IP 型节点为空。
-- 8 个重名节点已加“ (2)”后缀以保证配置可通过 Mihomo 校验；节点数以解析后的 proxies 计（1000 / 30 / 1000）。
-- 本仓库为快照，Space 每 2 小时自动刷新，GitHub 文件需手动重新推送才会更新。
+- 本仓库为快照；节点会随时间失效，下次本机实测后会重新推送更新。
 
-## 参考分前 30 个
+## 实测最快 30 个
 
-| # | 节点名 | 协议 | 国家 | 服务器 | 端口 | 参考分 | HTTPS 参考耗时 |
-|---|--------|------|------|--------|------|--------|----------------|
-| 1 | 🇸🇬[www.v2nodes.com] trojan-SG-... | trojan | 美国 (US) | www.wto.org | 8443 | 92 | 974 ms |
-| 2 | 🇺🇸US_18\|1.9MB/s | vless | 美国 (US) | rrrrr.260920-006.ccwu.cc | 443 | 92 | 1207 ms |
-| 3 | 🇪🇸ES_1\|1.8MB/s | vless | 美国 (US) | demsnp.welnax.ir | 2087 | 92 | 1253 ms |
-| 4 | 🇪🇸ES_2\|2.0MB/s | vless | 美国 (US) | demsnp.welnax.ir | 2087 | 92 | 1253 ms |
-| 5 | 🇺🇸US_15\|2.3MB/s | vless | 美国 (US) | ssss.22299999.xyz | 443 | 92 | 1405 ms |
-| 6 | 🇺🇸US_19\|2.2MB/s | vless | 美国 (US) | bb.1111-08.ccwu.cc | 443 | 92 | 1435 ms |
-| 7 | 🇸🇬[www.v2nodes.com] vless-SG-9... #1 | vless | 美国 (US) | www.gov.se | 8080 | 92 | 1478 ms |
-| 8 | 🏁RELAY-104.21.91.112-5160 | trojan | 美国 (US) | hk1.sanfen001.pics | 443 | 87 | 503 ms |
-| 9 | AutoAiVPN1557968 | vless | 美国 (US) | courses.mftplus.qzz.io | 2096 | 87 | 542 ms |
-| 10 | 🏁RELAY-104.18.8.83-1013 | trojan | 美国 (US) | www.calmlunch.com | 443 | 87 | 574 ms |
-| 11 | 🏁RELAY-104.21.91.112-5165 | trojan | 美国 (US) | kr2.sanfen001.pics | 443 | 87 | 649 ms |
-| 12 | 🏁RELAY-141.193.213.20-1185 | vmess | 美国 (US) | news.zoom.us | 8443 | 87 | 675 ms |
-| 13 | 🏁RELAY-104.18.42.163-0442 | vmess | 美国 (US) | www.shopify.com | 443 | 87 | 708 ms |
-| 14 | 🏁RELAY-104.26.13.31-1375 | vmess | 美国 (US) | ip.sb | 2086 | 87 | 726 ms |
-| 15 | 🇺🇸 美国 \| USA | vless | 美国 (US) | q0.w-9.de5.net | 443 | 87 | 751 ms |
-| 16 | ☁️ Cloudflare 0664 | trojan | 美国 (US) | floral-grass-aa1e.dianawpewpek1.workers.dev | 443 | 87 | 755 ms |
-| 17 | 🇺🇸 美国 \| USA #2 | vless | 美国 (US) | q9.w-9.de5.net | 443 | 87 | 781 ms |
-| 18 | 🏁RELAY-104.16.73.213-1081 | trojan | 美国 (US) | ip.myip2.qzz.io | 443 | 87 | 784 ms |
-| 19 | 🇺🇸US-169.197.143.223-0214 | vmess | 德国 (DE) | avgobeat.org | 443 | 87 | 790 ms |
-| 20 | 🏁RELAY-104.21.91.112-5163 | trojan | 美国 (US) | jp2.sanfen001.pics | 443 | 87 | 820 ms |
-| 21 | 🇺🇸 美国 \| USA #3 | vless | 美国 (US) | b7.c0-8.ccwu.cc | 443 | 87 | 885 ms |
-| 22 | 🇺🇸 美国 \| USA #12 | vless | 美国 (US) | hhh-73a.pages.dev | 443 | 87 | 887 ms |
-| 23 | 🏁RELAY-104.20.28.74-1374 | vmess | 美国 (US) | icook.tw | 2086 | 87 | 891 ms |
-| 24 | 🇺🇸 美国 \| USA #4 | vless | 美国 (US) | t9.w-9.de5.net | 443 | 87 | 956 ms |
-| 25 | 🇺🇸 美国 \| USA #5 | vless | 美国 (US) | n1.w-9.de5.net | 443 | 87 | 1023 ms |
-| 26 | 🇺🇸 美国 \| USA #6 | vless | 美国 (US) | r7.w-9.de5.net | 443 | 87 | 1105 ms |
-| 27 | vless-2119121911 | vless | 美国 (US) | aisplay.ais.co.th | 80 | 87 | 1119 ms |
-| 28 | 🇺🇸 美国 \| USA #7 | vless | 美国 (US) | q4.w-9.de5.net | 443 | 87 | 1127 ms |
-| 29 | 🏁RELAY-172.64.155.209-0680 | vmess | 美国 (US) | chatgpt.com | 8443 | 87 | 1141 ms |
-| 30 | 🇺🇸 美国 \| USA #8 | vless | 美国 (US) | n3.20260926-0x.ccwu.cc | 443 | 87 | 1147 ms |
+| # | 节点名 | 协议 | 服务器 | 端口 | 实测延迟 | ChatGPT 实测 |
+|---|--------|------|--------|------|----------|--------------|
+| 1 | SOCKS5 103.248.150.50 | socks5 | 103.248.150.50 | 42000 | 86 ms | ✓ 可用 |
+| 2 | SOCKS5 103.248.150.238 | socks5 | 103.248.150.238 | 42000 | 87 ms | ✓ 可用 |
+| 3 | vless-2125348505 | vless | 158.101.151.157 | 443 | 88 ms | ✓ 可用 |
+| 4 | vless-2115999813 | vless | 23.175.24.78 | 443 | 89 ms | ✓ 可用 |
+| 5 | vless-2116347080 | vless | 103.137.215.121 | 443 | 89 ms | ✓ 可用 |
+| 6 | hysteria2-1827145159 | hysteria2 | 8.209.247.109 | 443 | 90 ms | ✗ 不通 |
+| 7 | 🏳[www.v2nodes.com] ss- #10 | ss | 47.245.40.193 | 5555 | 91 ms | ✗ 不通 |
+| 8 | hysteria2-2063831135 | hysteria2 | 8.211.175.236 | 8443 | 94 ms | ✓ 可用 |
+| 9 | 🇯🇵JP-168.138.205.100-0242 | ss | 168.138.205.100 | 53758 | 95 ms | ✓ 可用 |
+| 10 | hysteria2-2076600409 | hysteria2 | 129.225.181.46 | 8443 | 101 ms | ✓ 可用 |
+| 11 | vless-2128501575 | vless | 23.175.24.62 | 443 | 106 ms | ✓ 可用 |
+| 12 | vless-2129329428 | vless | 116.206.93.33 | 443 | 110 ms | ✓ 可用 |
+| 13 | hysteria2-1832765364 | hysteria2 | 160.187.100.109 | 443 | 120 ms | ✓ 可用 |
+| 14 | hysteria2-1828371338 | hysteria2 | 103.115.109.49 | 443 | 124 ms | ✓ 可用 |
+| 15 | shadowsocks-2113105133 | ss | 3.36.122.11 | 443 | 131 ms | ✓ 可用 |
+| 16 | HTTP twmoon1-cdn-route.couldflare-cdn.com | http | twmoon1-cdn-route.couldflare-cdn.com | 1443 | 133 ms | ✓ 可用 |
+| 17 | vless-2078101884 | vless | 46.250.250.149 | 2053 | 148 ms | ✓ 可用 |
+| 18 | 🇰🇷[www.v2nodes.com] vless-KR-1... | vless | 152.69.226.63 | 25555 | 150 ms | ✓ 可用 |
+| 19 | shadowsocks-1827963019 | ss | 128.199.172.224 | 8080 | 151 ms | ✓ 可用 |
+| 20 | vmess-1863422780 | vmess | 149.88.23.202 | 18000 | 151 ms | ✓ 可用 |
+| 21 | 🇸🇬SG-149.88.106.73-0176 | ss | 149.88.106.73 | 19999 | 151 ms | ✓ 可用 |
+| 22 | 🇸🇬SG-68.183.227.4-0183 | ss | 68.183.227.4 | 8080 | 151 ms | ✓ 可用 |
+| 23 | shadowsocks-1828226964 | ss | 68.183.227.236 | 8080 | 152 ms | ✓ 可用 |
+| 24 | shadowsocks-1828227303 | ss | 68.183.227.45 | 8080 | 152 ms | ✓ 可用 |
+| 25 | 🇸🇬[www.v2nodes.com] ss-SG-1615... | ss | 149.88.106.74 | 19999 | 152 ms | ✓ 可用 |
+| 26 | hysteria2-2063831133 | hysteria2 | 152.70.237.123 | 2053 | 153 ms | ✓ 可用 |
+| 27 | vless-2122755745 | vless | 151.245.106.49 | 2053 | 153 ms | ✓ 可用 |
+| 28 | vmess-1827161063 | vmess | 149.88.23.207 | 18000 | 154 ms | ✓ 可用 |
+| 29 | 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | ss | 149.88.107.74 | 19999 | 154 ms | ✓ 可用 |
+| 30 | vmess-1944355335 | vmess | 129.154.61.196 | 800 | 155 ms | ✓ 可用 |
 
-完整 1000 个节点见 [index.html](https://chenjiangwen.github.io/free-nodes-sub/)（需开启 GitHub Pages）或仓库内的 index.html。
+完整 365 个节点见 [index.html](https://chenjiangwen.github.io/free-nodes-sub/)（GitHub Pages）或仓库内的 index.html。
