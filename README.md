@@ -1,79 +1,58 @@
 # free-nodes-sub
 
-公开免费 Clash Meta 节点订阅 —— **只含实测可用节点**。
+免费节点订阅中心：公开免费 Clash Meta 订阅，由 Muse 空间测试生成。
 
-更新时间：2026-12-09 05:40:06（UTC）· 由 GitHub Actions 每 4 小时自动抓取、检测、发布。
+更新时间：2026-12-09 13:42:16 CST（2026-12-09 05:42:16 UTC）
 
-## 订阅链接（Clash Meta 直接导入）
+## 订阅链接（链接不变，内容随更新）
 
-- 全部可用节点（104 个）：`https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml`
-- 最快 30 个：`https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml`
-- ChatGPT 地区推测可用（17 个）：`https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml`
+- 全部节点 293 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml
+- 实测最快 30 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml
+- ChatGPT 地区推测可用 276 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml
 
-节点页：https://chenjiangwen.github.io/free-nodes-sub/ （需在仓库 Settings > Pages 开启后访问）
+在 Clash Meta 里粘贴上面任一链接导入；开了自动更新后会定期拉取新内容，不用重新导入。
 
-## 本次检测
+节点页：https://chenjiangwen.github.io/free-nodes-sub/ （需在仓库 Settings > Pages 开启后访问），或直接看仓库里的 index.html。
 
-- 候选（去重后）：9457 个
-- TCP 端口存活：5785 个
-- Mihomo url-test 实测可用：104 个
-- 最终发布：全部 104 / 最快 30 / ChatGPT 17
+## 最快 30 个节点
 
-## 来源
+| # | 节点 | 协议 | 国家/地区 | 参考分 | 实测延迟 | 解锁推测 | 上次检测 |
+|---|---|---|---|---|---|---|---|
+| 1 | 日本3|@ripaojiedian | vless | Japan | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 2 | 🇺🇸US-137.184.89.151-0107 | ss | United States | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 3 | 爱沙尼亚+V2CROSS.COM | vless | Estonia | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 4 | 日本2|@ripaojiedian | vless | Japan | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 5 | 美国3|@ripaojiedian | vless | United States | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 6 | 🇮🇹IT-202.50.253.36-0140 | ss | Italy | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 7 | 🇮🇹IT-202.50.253.90-0171 | ss | Italy | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 8 | 美国1|@ripaojiedian | vless | United States | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 9 | 🇬🇧GB-82.38.31.213-0158 | ss | Netherlands | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 10 | 🇮🇹IT-202.50.253.99-0145 | ss | Italy | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 11 | 🇮🇹IT-202.50.253.63-0142 | ss | Italy | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 12 | 🇳🇱[www.v2nodes.com] vless-NL-1... #1 | vless | Finland | 72 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 13 | 台湾1|@ripaojiedian | trojan | Taiwan | 84 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 14 | 🏳[www.v2nodes.com] vless- #7 | vless | United States | 79 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 15 | 🇸🇬[www.v2nodes.com] vless-SG-1... | vless | United States | 79 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 16 | 日本4|@ripaojiedian | vless | Japan | 77 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 17 | github.com/freefq - 美国Fastly全球Anycast节点 13 | vmess | United States | 74 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 18 | github.com/freefq - 美国CloudFlare公司CDN节点 4 | vmess | United States | 82 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 19 | 🏳[www.v2nodes.com] vless- #2 | vless | United States | 79 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 20 | 🇭🇷[www.v2nodes.com] vless-HR-1... #1 | vless | Croatia | 73 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 21 | 🇸🇬[www.v2nodes.com] vless-SG-9... #1 | vless | United States | 87 | 10ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 22 | 罗马尼亚+V2CROSS.COM | hysteria2 | Netherlands | 84 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 23 | 美国+CloudFlare节点 | vless | United States | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 24 | 新西兰+V2CROSS.COM | ss | Italy | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 25 | 罗马尼亚+V2CROSS.COM #2 | hysteria2 | Netherlands | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 26 | 新西兰+V2CROSS.COM #2 | ss | Italy | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 27 | @VPsave #2 | hysteria2 | Germany | 79 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 28 | 🇺🇸 美国 | USA 4 | hysteria2 | United States | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 29 | 🇺🇸139909 | ⚡️Telegram = t.me/S... | hysteria2 | United States | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+| 30 | @OutlineReleasedKey | hysteria2 | Poland | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
 
-| 来源 | 拉到节点数 |
-|---|---|
-| Pawdroid 免费节点 | 10 |
-| ermaozi 订阅聚合 | 373 |
-| freefq 免费节点 | 14 |
-| ripaojiedian 免费节点 | 11 |
-| V2RayAggregator 聚合 | 4416 |
-| ermaozi Clash 配置 | 313 |
-| AutoMergePublicNodes | 281 |
-| morpheusadam best 2000 | 1643 |
-| Au1rxx free-vpn clash | 1706 |
-| OpenRay 有效节点 | 5594 |
-| roosterkid openproxylist | 111 |
-| Barabama FreeNodes merged | 327 |
+## 数据说明
 
-## 最快 30 个
-
-| # | 节点 | 协议 | 国家/地区 | 实测延迟(ms) | ChatGPT推测 |
-|---|---|---|---|---|---|
-| 1 | vmess-2094687997 | vmess | 未知 | 5 | — |
-| 2 | [OpenRay] 🌐XX-31 | vless | 未知 | 6 | — |
-| 3 | [OpenRay] 🌐XX-1708 | vless | 未知 | 6 | — |
-| 4 | [OpenRay] 🇺🇸US-574 | vless | US | 7 | ✅ 推测可用 |
-| 5 | [OpenRay] 🌐XX-266 | vless | 未知 | 7 | — |
-| 6 | shadowsocks-1959047522 | ss | 未知 | 7 | — |
-| 7 | [OpenRay] 🌐XX-486 | vless | 未知 | 7 | — |
-| 8 | [OpenRay] 🇺🇸US-50 | vless | US | 8 | ✅ 推测可用 |
-| 9 | [OpenRay] 🌐XX-1393 | vless | 未知 | 8 | — |
-| 10 | [OpenRay] 🌐XX-1535 | vless | 未知 | 8 | — |
-| 11 | 🇩🇪 德国 | DEU #2 | vless | DE | 9 | ✅ 推测可用 |
-| 12 | [OpenRay] 🌐XX-1315 | vless | 未知 | 9 | — |
-| 13 | [OpenRay] 🌐XX-699 | vless | 未知 | 9 | — |
-| 14 | [OpenRay] 🌐XX-1949 | vless | 未知 | 9 | — |
-| 15 | 🇺🇸 美国 | USA | vless | US | 9 | ✅ 推测可用 |
-| 16 | [OpenRay] 🇺🇸US-676 | vless | US | 9 | ✅ 推测可用 |
-| 17 | [OpenRay] 🌐XX-678 | vless | 未知 | 11 | — |
-| 18 | [OpenRay] 🌐XX-1988 | vless | 未知 | 11 | — |
-| 19 | [OpenRay] 🌐XX-691 | vless | 未知 | 12 | — |
-| 20 | [OpenRay] 🌐XX-145 | vless | 未知 | 13 | — |
-| 21 | [OpenRay] 🌐XX-428 | vless | 未知 | 13 | — |
-| 22 | [OpenRay] 🌐XX-214 | vless | 未知 | 13 | — |
-| 23 | [OpenRay] 🇳🇱NL-166 | vless | NL | 13 | ✅ 推测可用 |
-| 24 | AutoAiVPN1706477 | vless | 未知 | 14 | — |
-| 25 | [OpenRay] 🌐XX-2046 | vless | 未知 | 14 | — |
-| 26 | 🇺🇸 美国 | USA #6 | vless | US | 15 | ✅ 推测可用 |
-| 27 | [OpenRay] 🌐XX-530 | vless | 未知 | 15 | — |
-| 28 | 🇺🇸 美国 | USA #10 | vless | US | 16 | ✅ 推测可用 |
-| 29 | [OpenRay] 🌐XX-1999 | vless | 未知 | 17 | — |
-| 30 | [OpenRay] 🌐XX-463 | vless | 未知 | 42 | — |
-
-## 说明
-
-- 只有 TCP 端口能通、且 Mihomo url-test（测 https://www.gstatic.com/generate_204）返回真实延迟的节点才会被发布；测不到的直接剔除。
-- ChatGPT 解锁为按国家/地区推测，不是实测解锁。
-- hysteria/hysteria2 的 up/down 是默认值 10/100 Mbps，仅用于通过 Clash 校验，不是实测带宽。
-- 仅含公开免费节点，不含任何付费/私有订阅。
+- 来源：Muse 空间「免费节点订阅中心」每 2 小时从 6 个公开免费来源抓取、去重、合并（Pawdroid、ermaozi 订阅聚合、freefq、ripaojiedian、V2RayAggregator、ermaozi Clash 配置）；仅含公开免费节点，不含付费/私有订阅。
+- 参考分：域名解析、服务器国家、域名 HTTPS 可达性/耗时；解锁为按地区推测，非实测。
+- 实测延迟：空间一键批量测试，仅测参考分最高的前 40 个节点；最快 30 个里实测 21 个、其余 9 个为参考补齐；UDP 协议节点 TCP 直连测不了。
+- hysteria/hysteria2 的 up/down 为默认值（10/100 Mbps），仅用于 Clash 校验，非实测带宽。
+- GitHub Actions 自动检测已于 2026-12-09 停用，本仓库文件以空间版本为准。
