@@ -36,6 +36,13 @@ from concurrent.futures import ThreadPoolExecutor
 
 REPO_RAW_BASE = "https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main"
 TEST_URL = "https://www.gstatic.com/generate_204"
+
+# Kill-switch (added 2026-12-09): the user reverted to the Muse Space-tested
+# files and does not want GitHub Actions to overwrite them. When DISABLED is
+# True the workflow run exits 0 immediately without fetching, testing or
+# publishing anything. To re-enable, set DISABLED = False below (or set the
+# env var UPDATE_NODES_DISABLED=0) and push.
+DISABLED = os.environ.get("UPDATE_NODES_DISABLED", "1") != "0"
 MIHOMO_BIN = os.environ.get("MIHOMO_BIN", "./mihomo")
 TCP_TIMEOUT = float(os.environ.get("TCP_TIMEOUT", "3"))
 TCP_CONCURRENCY = int(os.environ.get("TCP_CONCURRENCY", "100"))
@@ -1158,6 +1165,9 @@ def build_readme(rows, updated, stats, per_source):
 # ---------------- main ----------------
 
 def main():
+    if DISABLED:
+        log("已停用（DISABLED=true）：跳过抓源、检测和发布，保留现有文件。")
+        return
     t_start = time.time()
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
     per_source = []
