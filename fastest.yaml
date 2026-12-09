@@ -1,4 +1,7 @@
-# 最快 30 个（实测 20 个 + 参考补齐 10 个）
+# 实测最快 30 个（本机实测延迟最低）
+# 实测时间：2026-12-09 17:09 CST
+# 测试方：用户本机 Clash Verge（中国本地实测，非服务器侧参考分）
+# 测试方法：gstatic generate_204 直连测速，超时 5s；共测 1003 个节点，365 个可用，取延迟最低 30 个
 # Generated in-space by 免费节点订阅中心; conversion template adapted
 # from SubBoost (AGPL-3.0): https://github.com/SubBoost/subboost
 mixed-port: 7890
@@ -16,119 +19,119 @@ dns:
   fake-ip-range: 198.18.0.1/16
   use-system-hosts: false
   default-nameserver:
-    - 180.76.76.76
-    - 182.254.118.118
-    - 8.8.8.8
-    - 180.184.2.2
+  - 180.76.76.76
+  - 182.254.118.118
+  - 8.8.8.8
+  - 180.184.2.2
   nameserver:
-    - 180.76.76.76
-    - 119.29.29.29
-    - 180.184.1.1
-    - 223.5.5.5
-    - 8.8.8.8
-    - https://223.6.6.6/dns-query#h3=true
-    - https://dns.alidns.com/dns-query
-    - https://cloudflare-dns.com/dns-query
-    - https://doh.pub/dns-query
+  - 180.76.76.76
+  - 119.29.29.29
+  - 180.184.1.1
+  - 223.5.5.5
+  - 8.8.8.8
+  - https://223.6.6.6/dns-query#h3=true
+  - https://dns.alidns.com/dns-query
+  - https://cloudflare-dns.com/dns-query
+  - https://doh.pub/dns-query
   fallback:
-    - https://dns.quad9.net/dns-query
-    - https://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
-    - https://public.dns.iij.jp/dns-query
-    - https://101.101.101.101/dns-query
-    - https://208.67.220.220/dns-query
-    - tls://8.8.4.4
-    - tls://1.0.0.1:853
-    - https://cloudflare-dns.com/dns-query
-    - https://dns.google/dns-query
+  - https://dns.quad9.net/dns-query
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  - https://public.dns.iij.jp/dns-query
+  - https://101.101.101.101/dns-query
+  - https://208.67.220.220/dns-query
+  - tls://8.8.4.4
+  - tls://1.0.0.1:853
+  - https://cloudflare-dns.com/dns-query
+  - https://dns.google/dns-query
   fallback-filter:
     geoip: true
     ipcidr:
-      - 240.0.0.0/4
-      - 0.0.0.0/32
-      - 127.0.0.1/32
+    - 240.0.0.0/4
+    - 0.0.0.0/32
+    - 127.0.0.1/32
     domain:
-      - +.google.com
-      - +.facebook.com
-      - +.twitter.com
-      - +.youtube.com
-      - +.xn--ngstr-lra8j.com
-      - +.google.cn
-      - +.googleapis.cn
-      - +.googleapis.com
-      - +.gvt1.com
+    - +.google.com
+    - +.facebook.com
+    - +.twitter.com
+    - +.youtube.com
+    - +.xn--ngstr-lra8j.com
+    - +.google.cn
+    - +.googleapis.cn
+    - +.googleapis.com
+    - +.gvt1.com
   fake-ip-filter:
-    - "*.lan"
-    - stun.*.*.*
-    - stun.*.*
-    - time.windows.com
-    - time.nist.gov
-    - time.apple.com
-    - time.asia.apple.com
-    - "*.ntp.org.cn"
-    - "*.openwrt.pool.ntp.org"
-    - time1.cloud.tencent.com
-    - time.ustc.edu.cn
-    - pool.ntp.org
-    - ntp.ubuntu.com
-    - ntp.aliyun.com
-    - ntp1.aliyun.com
-    - ntp2.aliyun.com
-    - ntp3.aliyun.com
-    - ntp4.aliyun.com
-    - ntp5.aliyun.com
-    - ntp6.aliyun.com
-    - ntp7.aliyun.com
-    - time1.aliyun.com
-    - time2.aliyun.com
-    - time3.aliyun.com
-    - time4.aliyun.com
-    - time5.aliyun.com
-    - time6.aliyun.com
-    - time7.aliyun.com
-    - "*.time.edu.cn"
-    - time1.apple.com
-    - time2.apple.com
-    - time3.apple.com
-    - time4.apple.com
-    - time5.apple.com
-    - time6.apple.com
-    - time7.apple.com
-    - time1.google.com
-    - time2.google.com
-    - time3.google.com
-    - time4.google.com
-    - music.163.com
-    - "*.music.163.com"
-    - "*.126.net"
-    - musicapi.taihe.com
-    - music.taihe.com
-    - songsearch.kugou.com
-    - trackercdn.kugou.com
-    - "*.kuwo.cn"
-    - api-jooxtt.sanook.com
-    - api.joox.com
-    - joox.com
-    - y.qq.com
-    - "*.y.qq.com"
-    - streamoc.music.tc.qq.com
-    - mobileoc.music.tc.qq.com
-    - isure.stream.qqmusic.qq.com
-    - dl.stream.qqmusic.qq.com
-    - aqqmusic.tc.qq.com
-    - amobile.music.tc.qq.com
-    - "*.xiami.com"
-    - "*.music.migu.cn"
-    - music.migu.cn
-    - "*.msftconnecttest.com"
-    - "*.msftncsi.com"
-    - localhost.ptlogin2.qq.com
-    - "*.*.*.srv.nintendo.net"
-    - "*.*.stun.playstation.net"
-    - xbox.*.*.microsoft.com
-    - "*.ipv6.microsoft.com"
-    - "*.*.xboxlive.com"
-    - speedtest.cros.wr.pvp.net
+  - '*.lan'
+  - stun.*.*.*
+  - stun.*.*
+  - time.windows.com
+  - time.nist.gov
+  - time.apple.com
+  - time.asia.apple.com
+  - '*.ntp.org.cn'
+  - '*.openwrt.pool.ntp.org'
+  - time1.cloud.tencent.com
+  - time.ustc.edu.cn
+  - pool.ntp.org
+  - ntp.ubuntu.com
+  - ntp.aliyun.com
+  - ntp1.aliyun.com
+  - ntp2.aliyun.com
+  - ntp3.aliyun.com
+  - ntp4.aliyun.com
+  - ntp5.aliyun.com
+  - ntp6.aliyun.com
+  - ntp7.aliyun.com
+  - time1.aliyun.com
+  - time2.aliyun.com
+  - time3.aliyun.com
+  - time4.aliyun.com
+  - time5.aliyun.com
+  - time6.aliyun.com
+  - time7.aliyun.com
+  - '*.time.edu.cn'
+  - time1.apple.com
+  - time2.apple.com
+  - time3.apple.com
+  - time4.apple.com
+  - time5.apple.com
+  - time6.apple.com
+  - time7.apple.com
+  - time1.google.com
+  - time2.google.com
+  - time3.google.com
+  - time4.google.com
+  - music.163.com
+  - '*.music.163.com'
+  - '*.126.net'
+  - musicapi.taihe.com
+  - music.taihe.com
+  - songsearch.kugou.com
+  - trackercdn.kugou.com
+  - '*.kuwo.cn'
+  - api-jooxtt.sanook.com
+  - api.joox.com
+  - joox.com
+  - y.qq.com
+  - '*.y.qq.com'
+  - streamoc.music.tc.qq.com
+  - mobileoc.music.tc.qq.com
+  - isure.stream.qqmusic.qq.com
+  - dl.stream.qqmusic.qq.com
+  - aqqmusic.tc.qq.com
+  - amobile.music.tc.qq.com
+  - '*.xiami.com'
+  - '*.music.migu.cn'
+  - music.migu.cn
+  - '*.msftconnecttest.com'
+  - '*.msftncsi.com'
+  - localhost.ptlogin2.qq.com
+  - '*.*.*.srv.nintendo.net'
+  - '*.*.stun.playstation.net'
+  - xbox.*.*.microsoft.com
+  - '*.ipv6.microsoft.com'
+  - '*.*.xboxlive.com'
+  - speedtest.cros.wr.pvp.net
 profile:
   store-selected: true
   store-fake-ip: false
@@ -138,17 +141,17 @@ sniffer:
   sniff:
     TLS:
       ports:
-        - 443
-        - 8443
+      - 443
+      - 8443
     HTTP:
       ports:
-        - 80
-        - 8080-8880
+      - 80
+      - 8080-8880
       override-destination: true
     QUIC:
       ports:
-        - 443
-        - 8443
+      - 443
+      - 8443
 geodata-mode: true
 geo-auto-update: true
 geodata-loader: standard
@@ -159,486 +162,518 @@ geox-url:
   mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb
   asn: https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb
 proxies:
-  - name: 🏁RELAY-104.21.91.112-5165
-    type: trojan
-    server: kr2.sanfen001.pics
-    port: 443
-    password: 8800c518-e68a-4441-a45c-cd67855784c8
-    sni: kr1.sanfen001.pics
-    udp: true
-  - name: 🇺🇸US_19|2.2MB/s
-    type: vless
-    server: bb.1111-08.ccwu.cc
-    port: 443
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    udp: true
-    tls: true
-    servername: bb.1111-08.ccwu.cc
-    client-fingerprint: android
-  - name: 🏁RELAY-104.18.42.163-0442
-    type: vmess
-    server: www.shopify.com
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: guanwang.awsno.com
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-    type: vless
-    server: www.gov.se
-    port: 8080
-    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-    udp: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-  - name: ☁️ Cloudflare 0664
-    type: trojan
-    server: floral-grass-aa1e.dianawpewpek1.workers.dev
-    port: 443
-    password: uFepQ5r4JSusbY
-    sni: floral-grass-aa1e.dianawpewpek1.workers.dev
-    udp: true
-    skip-cert-verify: true
-    network: ws
-    ws-opts:
-      path: /
-      headers: {}
-  - name: 🏁RELAY-104.18.8.83-1013
-    type: trojan
-    server: www.calmlunch.com
-    port: 443
-    password: humanity
-    sni: www.calmlunch.com
-    udp: true
-    network: ws
-    ws-opts:
-      path: /assignment
-      headers: {}
-  - name: 🏁RELAY-141.193.213.20-1185
-    type: vmess
-    server: news.zoom.us
-    port: 8443
-    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: matrix.phonicsindia.mobi
-  - name: 🇺🇸US_18|1.9MB/s
-    type: vless
-    server: rrrrr.260920-006.ccwu.cc
-    port: 443
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    udp: true
-    tls: true
-    servername: rrrrr.260920-006.ccwu.cc
-    client-fingerprint: android
-  - name: 🏁RELAY-104.26.13.31-1375
-    type: vmess
-    server: ip.sb
-    port: 2086
-    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-    alterId: 0
-    cipher: auto
-    udp: true
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: ip1.1789034.xyz
-  - name: 🏁RELAY-104.16.73.213-1081
-    type: trojan
-    server: ip.myip2.qzz.io
-    port: 443
-    password: humanity
-    sni: www.ignitelimit.com
-    udp: true
-    network: ws
-    ws-opts:
-      path: /assignment
-      headers: {}
-  - name: AutoAiVPN1557968
-    type: vless
-    server: courses.mftplus.qzz.io
-    port: 2096
-    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-    udp: true
-    tls: true
-    servername: courses.mftplus.qzz.io
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: courses.mftplus.qzz.io
-  - name: 🇪🇸ES_2|2.0MB/s
-    type: vless
-    server: demsnp.welnax.ir
-    port: 2087
-    uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-    udp: true
-    tls: true
-    servername: demsnp.welnax.ir
-    client-fingerprint: ios
-  - name: 🇺🇸 美国 | USA
-    type: vless
-    server: q0.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: q0.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: 🇪🇸ES_1|1.8MB/s
-    type: vless
-    server: demsnp.welnax.ir
-    port: 2087
-    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-    udp: true
-    tls: true
-    servername: demsnp.welnax.ir
-    client-fingerprint: chrome
-  - name: 🇺🇸US_15|2.3MB/s
-    type: vless
-    server: ssss.22299999.xyz
-    port: 443
-    uuid: da988d4c-540f-4719-896e-a878812bad69
-    udp: true
-    tls: true
-    servername: ssss.22299999.xyz
-    client-fingerprint: android
-  - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
-    type: trojan
-    server: www.wto.org
-    port: 8443
-    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-    sni: jiangjc.pages.dev
-    udp: true
-    skip-cert-verify: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: jiangjc.pages.dev
-  - name: 🇺🇸US-169.197.143.223-0214
-    type: vmess
-    server: avgobeat.org
-    port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: avgobeat.org
-  - name: 🏁RELAY-104.21.91.112-5163
-    type: trojan
-    server: jp2.sanfen001.pics
-    port: 443
-    password: 8800c518-e68a-4441-a45c-cd67855784c8
-    sni: jp1.sanfen001.pics
-    udp: true
-  - name: 🏁RELAY-104.21.91.112-5160
-    type: trojan
-    server: hk1.sanfen001.pics
-    port: 443
-    password: 8800c518-e68a-4441-a45c-cd67855784c8
-    sni: hk1.sanfen001.pics
-    udp: true
-  - name: "🇺🇸 美国 | USA #2"
-    type: vless
-    server: q9.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: q9.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: "🇺🇸 美国 | USA #3"
-    type: vless
-    server: b7.c0-8.ccwu.cc
-    port: 443
-    uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-    udp: true
-    tls: true
-    servername: b7.c0-8.ccwu.cc
-    client-fingerprint: android
-    network: xhttp
-  - name: "🇺🇸 美国 | USA #12"
-    type: vless
-    server: hhh-73a.pages.dev
-    port: 443
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    udp: true
-    tls: true
-    servername: hhh-73a.pages.dev
-    network: ws
-    ws-opts:
-      path: /fp=chrome
-      headers:
-        Host: hhh-73a.pages.dev
-  - name: 🏁RELAY-104.20.28.74-1374
-    type: vmess
-    server: icook.tw
-    port: 2086
-    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-    alterId: 0
-    cipher: auto
-    udp: true
-    network: ws
-    ws-opts:
-      path: github.com/Alvin9999
-      headers:
-        Host: ip1.1789034.xyz
-  - name: "🇺🇸 美国 | USA #4"
-    type: vless
-    server: t9.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: t9.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: "🇺🇸 美国 | USA #5"
-    type: vless
-    server: n1.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: n1.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: "🇺🇸 美国 | USA #6"
-    type: vless
-    server: r7.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: r7.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: vless-2119121911
-    network: ws
-    port: 80
-    server: aisplay.ais.co.th
-    type: vless
-    udp: true
-    uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
-  - name: "🇺🇸 美国 | USA #7"
-    type: vless
-    server: q4.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: q4.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: 🏁RELAY-172.64.155.209-0680
-    type: vmess
-    server: chatgpt.com
-    port: 8443
-    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: v2ray1.dozapp.xyz
-  - name: "🇺🇸 美国 | USA #8"
-    type: vless
-    server: n3.20260926-0x.ccwu.cc
-    port: 443
-    uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-    udp: true
-    tls: true
-    servername: n3.20260926-0x.ccwu.cc
-    client-fingerprint: android
-    network: xhttp
+- name: SOCKS5 103.248.150.50
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: SOCKS5 103.248.150.238
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  udp: true
+  username: tB4vN7qP
+  password: J5rM2xL9
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2125348505
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2115999813
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  server: 23.175.24.78
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2116347080
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- name: hysteria2-1827145159
+  password: usqmqUKJFIlCmvkCNSY64L3k
+  port: 443
+  server: 8.209.247.109
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '🏳[www.v2nodes.com] ss- #10'
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: hysteria2-2063831135
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇯🇵JP-168.138.205.100-0242
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: hysteria2-2076600409
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2128501575
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  server: 23.175.24.62
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2129329428
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- name: hysteria2-1832765364
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: hysteria2-1828371338
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- cipher: aes-256-cfb
+  name: shadowsocks-2113105133
+  password: amazonskr05
+  port: 443
+  server: 3.36.122.11
+  type: ss
+  udp: true
+- name: HTTP twmoon1-cdn-route.couldflare-cdn.com
+  type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: 1443
+  udp: false
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+- client-fingerprint: edge
+  name: vless-2078101884
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  server: 46.250.250.149
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+- cipher: rc4-md5
+  name: shadowsocks-1827963019
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.199.172.224
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1863422780
+  network: tcp
+  port: 18000
+  server: 149.88.23.202
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: 🇸🇬SG-149.88.106.73-0176
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬SG-68.183.227.4-0183
+  type: ss
+  server: 68.183.227.4
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1828226964
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.236
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1828227303
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.45
+  type: ss
+  udp: true
+- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: hysteria2-2063831133
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- client-fingerprint: safari
+  name: vless-2122755745
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- alterId: 0
+  cipher: auto
+  name: vmess-1827161063
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1944355335
+  network: tcp
+  port: 800
+  server: 129.154.61.196
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 proxy-groups:
-  - name: 🚀 节点选择
-    type: select
-    proxies:
-      - ⚡ 自动选择
-      - DIRECT
-      - REJECT
-      - 🏁RELAY-104.21.91.112-5165
-      - 🇺🇸US_19|2.2MB/s
-      - 🏁RELAY-104.18.42.163-0442
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - ☁️ Cloudflare 0664
-      - 🏁RELAY-104.18.8.83-1013
-      - 🏁RELAY-141.193.213.20-1185
-      - 🇺🇸US_18|1.9MB/s
-      - 🏁RELAY-104.26.13.31-1375
-      - 🏁RELAY-104.16.73.213-1081
-      - AutoAiVPN1557968
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸 美国 | USA
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US-169.197.143.223-0214
-      - 🏁RELAY-104.21.91.112-5163
-      - 🏁RELAY-104.21.91.112-5160
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "🇺🇸 美国 | USA #12"
-      - 🏁RELAY-104.20.28.74-1374
-      - "🇺🇸 美国 | USA #4"
-      - "🇺🇸 美国 | USA #5"
-      - "🇺🇸 美国 | USA #6"
-      - vless-2119121911
-      - "🇺🇸 美国 | USA #7"
-      - 🏁RELAY-172.64.155.209-0680
-      - "🇺🇸 美国 | USA #8"
-  - name: ⚡ 自动选择
-    type: url-test
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    lazy: false
-    proxies:
-      - 🏁RELAY-104.21.91.112-5165
-      - 🇺🇸US_19|2.2MB/s
-      - 🏁RELAY-104.18.42.163-0442
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - ☁️ Cloudflare 0664
-      - 🏁RELAY-104.18.8.83-1013
-      - 🏁RELAY-141.193.213.20-1185
-      - 🇺🇸US_18|1.9MB/s
-      - 🏁RELAY-104.26.13.31-1375
-      - 🏁RELAY-104.16.73.213-1081
-      - AutoAiVPN1557968
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸 美国 | USA
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US-169.197.143.223-0214
-      - 🏁RELAY-104.21.91.112-5163
-      - 🏁RELAY-104.21.91.112-5160
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "🇺🇸 美国 | USA #12"
-      - 🏁RELAY-104.20.28.74-1374
-      - "🇺🇸 美国 | USA #4"
-      - "🇺🇸 美国 | USA #5"
-      - "🇺🇸 美国 | USA #6"
-      - vless-2119121911
-      - "🇺🇸 美国 | USA #7"
-      - 🏁RELAY-172.64.155.209-0680
-      - "🇺🇸 美国 | USA #8"
-  - name: 🛑 广告拦截
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-      - 🚀 节点选择
-  - name: 🏠 私有网络
-    type: select
-    proxies: &a1
-      - DIRECT
-      - REJECT
-      - 🚀 节点选择
-      - ⚡ 自动选择
-      - 🏁RELAY-104.21.91.112-5165
-      - 🇺🇸US_19|2.2MB/s
-      - 🏁RELAY-104.18.42.163-0442
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - ☁️ Cloudflare 0664
-      - 🏁RELAY-104.18.8.83-1013
-      - 🏁RELAY-141.193.213.20-1185
-      - 🇺🇸US_18|1.9MB/s
-      - 🏁RELAY-104.26.13.31-1375
-      - 🏁RELAY-104.16.73.213-1081
-      - AutoAiVPN1557968
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸 美国 | USA
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US-169.197.143.223-0214
-      - 🏁RELAY-104.21.91.112-5163
-      - 🏁RELAY-104.21.91.112-5160
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "🇺🇸 美国 | USA #12"
-      - 🏁RELAY-104.20.28.74-1374
-      - "🇺🇸 美国 | USA #4"
-      - "🇺🇸 美国 | USA #5"
-      - "🇺🇸 美国 | USA #6"
-      - vless-2119121911
-      - "🇺🇸 美国 | USA #7"
-      - 🏁RELAY-172.64.155.209-0680
-      - "🇺🇸 美国 | USA #8"
-  - name: 🔒 国内服务
-    type: select
-    proxies: *a1
-  - name: 🌍 非中国
-    type: select
-    proxies: &a2
-      - 🚀 节点选择
-      - ⚡ 自动选择
-      - DIRECT
-      - REJECT
-      - 🏁RELAY-104.21.91.112-5165
-      - 🇺🇸US_19|2.2MB/s
-      - 🏁RELAY-104.18.42.163-0442
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - ☁️ Cloudflare 0664
-      - 🏁RELAY-104.18.8.83-1013
-      - 🏁RELAY-141.193.213.20-1185
-      - 🇺🇸US_18|1.9MB/s
-      - 🏁RELAY-104.26.13.31-1375
-      - 🏁RELAY-104.16.73.213-1081
-      - AutoAiVPN1557968
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸 美国 | USA
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US-169.197.143.223-0214
-      - 🏁RELAY-104.21.91.112-5163
-      - 🏁RELAY-104.21.91.112-5160
-      - "🇺🇸 美国 | USA #2"
-      - "🇺🇸 美国 | USA #3"
-      - "🇺🇸 美国 | USA #12"
-      - 🏁RELAY-104.20.28.74-1374
-      - "🇺🇸 美国 | USA #4"
-      - "🇺🇸 美国 | USA #5"
-      - "🇺🇸 美国 | USA #6"
-      - vless-2119121911
-      - "🇺🇸 美国 | USA #7"
-      - 🏁RELAY-172.64.155.209-0680
-      - "🇺🇸 美国 | USA #8"
-  - name: 🐟 漏网之鱼
-    type: select
-    proxies: *a2
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
+- name: ⚡ 自动选择
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  lazy: false
+  proxies:
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+  - 🚀 节点选择
+- name: 🏠 私有网络
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
+- name: 🔒 国内服务
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
+- name: 🌍 非中国
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - SOCKS5 103.248.150.50
+  - SOCKS5 103.248.150.238
+  - vless-2125348505
+  - vless-2115999813
+  - vless-2116347080
+  - hysteria2-1827145159
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2063831135
+  - 🇯🇵JP-168.138.205.100-0242
+  - hysteria2-2076600409
+  - vless-2128501575
+  - vless-2129329428
+  - hysteria2-1832765364
+  - hysteria2-1828371338
+  - shadowsocks-2113105133
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - vless-2078101884
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - shadowsocks-1827963019
+  - vmess-1863422780
+  - 🇸🇬SG-149.88.106.73-0176
+  - 🇸🇬SG-68.183.227.4-0183
+  - shadowsocks-1828226964
+  - shadowsocks-1828227303
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - hysteria2-2063831133
+  - vless-2122755745
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - vmess-1944355335
 rule-providers:
   category-ads-all:
     type: http
@@ -690,11 +725,11 @@ rule-providers:
     interval: 86400
     format: mrs
 rules:
-  - RULE-SET,category-ads-all,🛑 广告拦截
-  - RULE-SET,private,🏠 私有网络
-  - RULE-SET,private-ip,🏠 私有网络,no-resolve
-  - RULE-SET,geolocation-cn,🔒 国内服务
-  - RULE-SET,cn-ip,🔒 国内服务,no-resolve
-  - RULE-SET,geolocation-!cn,🌍 非中国
-  - RULE-SET,cn,🔒 国内服务
-  - MATCH,🐟 漏网之鱼
+- RULE-SET,category-ads-all,🛑 广告拦截
+- RULE-SET,private,🏠 私有网络
+- RULE-SET,private-ip,🏠 私有网络,no-resolve
+- RULE-SET,geolocation-cn,🔒 国内服务
+- RULE-SET,cn-ip,🔒 国内服务,no-resolve
+- RULE-SET,geolocation-!cn,🌍 非中国
+- RULE-SET,cn,🔒 国内服务
+- MATCH,🐟 漏网之鱼
