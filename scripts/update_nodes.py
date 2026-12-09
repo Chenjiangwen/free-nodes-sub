@@ -422,6 +422,53 @@ ALLOW = {
 }
 
 
+# Shadowsocks ciphers Mihomo v1.19.26 actually accepts (verified with
+# `mihomo -t` on 2026-12-09). Anything else fails the WHOLE config
+# validation: one node with an unknown cipher (garbage bytes from a
+# malformed ss:// link, or "chacha20-poly1305" without "-ietf-") makes
+# `mihomo -t` reject the file, and the old code only retried 5 drops.
+SS_CIPHERS = {
+    "aes-128-gcm", "aes-256-gcm", "chacha20-ietf-poly1305",
+    "xchacha20-ietf-poly1305", "aes-128-ctr", "aes-256-ctr",
+    "aes-128-cfb", "aes-256-cfb", "chacha20-ietf", "xchacha20",
+    "rc4-md5", "none",
+    "2022-blake3-aes-128-gcm", "2022-blake3-aes-256-gcm",
+    "2022-blake3-chacha20-poly1305",
+}
+SS_CIPHER_ALIASES = {
+    "chacha20-poly1305": "chacha20-ietf-poly1305",
+    "xchacha20-poly1305": "xchacha20-ietf-poly1305",
+}
+# 2022-* ciphers need a base64 key of exactly this many bytes.
+SS_2022_KEYLEN = {
+    "2022-blake3-aes-128-gcm": 16,
+    "2022-blake3-aes-256-gcm": 32,
+    "2022-blake3-chacha20-poly1305": 32,
+}
+
+
+def _clean_ss(node):
+    """Validate/normalize an ss node's cipher; return False to drop it."""
+    cipher = str(node.get("cipher") or "").strip().lower()
+    cipher = SS_CIPHER_ALIASES.get(cipher, cipher)
+    password = str(node.get("password") or "")
+    # Garbage bytes (from malformed base64 in the source) can never be a
+    # real cipher/password; drop the node here instead of letting it fail
+    # the whole Mihomo config validation later.
+    if (not cipher or cipher not in SS_CIPHERS or not password
+            or any(ord(c) < 0x20 or ord(c) == 0x7F for c in cipher + password)):
+        return False
+    node["cipher"] = cipher
+    if cipher in SS_2022_KEYLEN:
+        try:
+            raw = base64.urlsafe_b64decode(password + "=" * (-len(password) % 4))
+        except Exception:
+            return False
+        if len(raw) != SS_2022_KEYLEN[cipher]:
+            return False
+    return True
+
+
 def sanitize(node):
     """Return a Clash-safe proxy dict, or None to drop."""
     if not isinstance(node, dict):
@@ -442,6 +489,8 @@ def sanitize(node):
         return None
     if t == "ss" and (not node.get("cipher") or not node.get("password")):
         return None
+    if t == "ss" and not _clean_ss(node):
+        return None  # unknown/garbage cipher (or bad 2022-* key): unusable
     if t == "hysteria" and not node.get("auth-str"):
         return None  # unauthenticated hysteria v1 is unusable; drop it
     if t in ("hysteria", "hysteria2"):
@@ -568,8 +617,11 @@ def mihomo_test(alive, workdir):
         log(f"Mihomo binary not found at {MIHOMO_BIN}; skipping real-latency test")
         return {}, {}
     # Validate config; if one bad proxy fails the whole file, drop it and retry
-    # (max 5 retries) so a single bad node can't kill the real-latency stage.
-    for attempt in range(6):
+    # (max 100 retries) so a single bad node can't kill the real-latency stage.
+    # (2026-12-09 root cause: 52 ss nodes with unknown/garbage ciphers failed
+    # validation and the old 5-retry cap gave up; sanitize() now filters them
+    # upfront, this higher cap is belt-and-braces.)
+    for attempt in range(101):
         with open(cfg_path, "w", encoding="utf-8") as f:
             yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
         chk = subprocess.run([MIHOMO_BIN, "-t", "-f", cfg_path],
@@ -579,7 +631,7 @@ def mihomo_test(alive, workdir):
         err = (chk.stderr or chk.stdout or "")
         log(f"Mihomo config validation failed (attempt {attempt + 1}): {err[-300:]}")
         m = re.search(r"proxy (\d+):", err)
-        if m and attempt < 5:
+        if m and attempt < 100:
             bad_idx = int(m.group(1))
             if 0 <= bad_idx < len(cfg["proxies"]):
                 bad = cfg["proxies"].pop(bad_idx)
