@@ -1,4 +1,4 @@
-# 参考分前 30 个（参考分排序，非延迟排序）
+# 最快 30 个（实测 20 个 + 参考补齐 10 个）
 # Generated in-space by 免费节点订阅中心; conversion template adapted
 # from SubBoost (AGPL-3.0): https://github.com/SubBoost/subboost
 mixed-port: 7890
@@ -159,55 +159,13 @@ geox-url:
   mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb
   asn: https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb
 proxies:
-  - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - name: 🏁RELAY-104.21.91.112-5165
     type: trojan
-    server: www.wto.org
-    port: 8443
-    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-    sni: jiangjc.pages.dev
-    udp: true
-    skip-cert-verify: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: jiangjc.pages.dev
-  - name: 🇺🇸US_18|1.9MB/s
-    type: vless
-    server: rrrrr.260920-006.ccwu.cc
+    server: kr2.sanfen001.pics
     port: 443
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    password: 8800c518-e68a-4441-a45c-cd67855784c8
+    sni: kr1.sanfen001.pics
     udp: true
-    tls: true
-    servername: rrrrr.260920-006.ccwu.cc
-    client-fingerprint: android
-  - name: 🇪🇸ES_1|1.8MB/s
-    type: vless
-    server: demsnp.welnax.ir
-    port: 2087
-    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-    udp: true
-    tls: true
-    servername: demsnp.welnax.ir
-    client-fingerprint: chrome
-  - name: 🇪🇸ES_2|2.0MB/s
-    type: vless
-    server: demsnp.welnax.ir
-    port: 2087
-    uuid: 4b4c75c8-d676-5215-e937-512446a5638b
-    udp: true
-    tls: true
-    servername: demsnp.welnax.ir
-    client-fingerprint: ios
-  - name: 🇺🇸US_15|2.3MB/s
-    type: vless
-    server: ssss.22299999.xyz
-    port: 443
-    uuid: da988d4c-540f-4719-896e-a878812bad69
-    udp: true
-    tls: true
-    servername: ssss.22299999.xyz
-    client-fingerprint: android
   - name: 🇺🇸US_19|2.2MB/s
     type: vless
     server: bb.1111-08.ccwu.cc
@@ -217,70 +175,6 @@ proxies:
     tls: true
     servername: bb.1111-08.ccwu.cc
     client-fingerprint: android
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-    type: vless
-    server: www.gov.se
-    port: 8080
-    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-    udp: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-  - name: 🏁RELAY-104.21.91.112-5160
-    type: trojan
-    server: hk1.sanfen001.pics
-    port: 443
-    password: 8800c518-e68a-4441-a45c-cd67855784c8
-    sni: hk1.sanfen001.pics
-    udp: true
-  - name: AutoAiVPN1557968
-    type: vless
-    server: courses.mftplus.qzz.io
-    port: 2096
-    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-    udp: true
-    tls: true
-    servername: courses.mftplus.qzz.io
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-      headers:
-        Host: courses.mftplus.qzz.io
-  - name: 🏁RELAY-104.18.8.83-1013
-    type: trojan
-    server: www.calmlunch.com
-    port: 443
-    password: humanity
-    sni: www.calmlunch.com
-    udp: true
-    network: ws
-    ws-opts:
-      path: /assignment
-      headers: {}
-  - name: 🏁RELAY-104.21.91.112-5165
-    type: trojan
-    server: kr2.sanfen001.pics
-    port: 443
-    password: 8800c518-e68a-4441-a45c-cd67855784c8
-    sni: kr1.sanfen001.pics
-    udp: true
-  - name: 🏁RELAY-141.193.213.20-1185
-    type: vmess
-    server: news.zoom.us
-    port: 8443
-    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: matrix.phonicsindia.mobi
   - name: 🏁RELAY-104.18.42.163-0442
     type: vmess
     server: www.shopify.com
@@ -296,6 +190,63 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+    type: vless
+    server: www.gov.se
+    port: 8080
+    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+    udp: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  - name: ☁️ Cloudflare 0664
+    type: trojan
+    server: floral-grass-aa1e.dianawpewpek1.workers.dev
+    port: 443
+    password: uFepQ5r4JSusbY
+    sni: floral-grass-aa1e.dianawpewpek1.workers.dev
+    udp: true
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /
+      headers: {}
+  - name: 🏁RELAY-104.18.8.83-1013
+    type: trojan
+    server: www.calmlunch.com
+    port: 443
+    password: humanity
+    sni: www.calmlunch.com
+    udp: true
+    network: ws
+    ws-opts:
+      path: /assignment
+      headers: {}
+  - name: 🏁RELAY-141.193.213.20-1185
+    type: vmess
+    server: news.zoom.us
+    port: 8443
+    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: matrix.phonicsindia.mobi
+  - name: 🇺🇸US_18|1.9MB/s
+    type: vless
+    server: rrrrr.260920-006.ccwu.cc
+    port: 443
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    udp: true
+    tls: true
+    servername: rrrrr.260920-006.ccwu.cc
+    client-fingerprint: android
   - name: 🏁RELAY-104.26.13.31-1375
     type: vmess
     server: ip.sb
@@ -309,38 +260,6 @@ proxies:
       path: github.com/Alvin9999
       headers:
         Host: ip1.1789034.xyz
-  - name: 🇺🇸 美国 | USA
-    type: vless
-    server: q0.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: q0.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
-  - name: ☁️ Cloudflare 0664
-    type: trojan
-    server: floral-grass-aa1e.dianawpewpek1.workers.dev
-    port: 443
-    password: uFepQ5r4JSusbY
-    sni: floral-grass-aa1e.dianawpewpek1.workers.dev
-    udp: true
-    skip-cert-verify: true
-    network: ws
-    ws-opts:
-      path: /
-      headers: {}
-  - name: "🇺🇸 美国 | USA #2"
-    type: vless
-    server: q9.w-9.de5.net
-    port: 443
-    uuid: a521e547-0a42-48cd-96df-1d366585e303
-    udp: true
-    tls: true
-    servername: q9.w-9.de5.net
-    client-fingerprint: android
-    network: xhttp
   - name: 🏁RELAY-104.16.73.213-1081
     type: trojan
     server: ip.myip2.qzz.io
@@ -352,6 +271,70 @@ proxies:
     ws-opts:
       path: /assignment
       headers: {}
+  - name: AutoAiVPN1557968
+    type: vless
+    server: courses.mftplus.qzz.io
+    port: 2096
+    uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+    udp: true
+    tls: true
+    servername: courses.mftplus.qzz.io
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+      headers:
+        Host: courses.mftplus.qzz.io
+  - name: 🇪🇸ES_2|2.0MB/s
+    type: vless
+    server: demsnp.welnax.ir
+    port: 2087
+    uuid: 4b4c75c8-d676-5215-e937-512446a5638b
+    udp: true
+    tls: true
+    servername: demsnp.welnax.ir
+    client-fingerprint: ios
+  - name: 🇺🇸 美国 | USA
+    type: vless
+    server: q0.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: q0.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
+  - name: 🇪🇸ES_1|1.8MB/s
+    type: vless
+    server: demsnp.welnax.ir
+    port: 2087
+    uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+    udp: true
+    tls: true
+    servername: demsnp.welnax.ir
+    client-fingerprint: chrome
+  - name: 🇺🇸US_15|2.3MB/s
+    type: vless
+    server: ssss.22299999.xyz
+    port: 443
+    uuid: da988d4c-540f-4719-896e-a878812bad69
+    udp: true
+    tls: true
+    servername: ssss.22299999.xyz
+    client-fingerprint: android
+  - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+    type: trojan
+    server: www.wto.org
+    port: 8443
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    sni: jiangjc.pages.dev
+    udp: true
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: jiangjc.pages.dev
   - name: 🇺🇸US-169.197.143.223-0214
     type: vmess
     server: avgobeat.org
@@ -373,6 +356,23 @@ proxies:
     password: 8800c518-e68a-4441-a45c-cd67855784c8
     sni: jp1.sanfen001.pics
     udp: true
+  - name: 🏁RELAY-104.21.91.112-5160
+    type: trojan
+    server: hk1.sanfen001.pics
+    port: 443
+    password: 8800c518-e68a-4441-a45c-cd67855784c8
+    sni: hk1.sanfen001.pics
+    udp: true
+  - name: "🇺🇸 美国 | USA #2"
+    type: vless
+    server: q9.w-9.de5.net
+    port: 443
+    uuid: a521e547-0a42-48cd-96df-1d366585e303
+    udp: true
+    tls: true
+    servername: q9.w-9.de5.net
+    client-fingerprint: android
+    network: xhttp
   - name: "🇺🇸 美国 | USA #3"
     type: vless
     server: b7.c0-8.ccwu.cc
@@ -487,26 +487,26 @@ proxy-groups:
       - ⚡ 自动选择
       - DIRECT
       - REJECT
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US_18|1.9MB/s
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇺🇸US_19|2.2MB/s
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 🏁RELAY-104.21.91.112-5160
-      - AutoAiVPN1557968
-      - 🏁RELAY-104.18.8.83-1013
       - 🏁RELAY-104.21.91.112-5165
-      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_19|2.2MB/s
       - 🏁RELAY-104.18.42.163-0442
-      - 🏁RELAY-104.26.13.31-1375
-      - 🇺🇸 美国 | USA
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
       - ☁️ Cloudflare 0664
-      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_18|1.9MB/s
+      - 🏁RELAY-104.26.13.31-1375
       - 🏁RELAY-104.16.73.213-1081
+      - AutoAiVPN1557968
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸 美国 | USA
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
       - 🇺🇸US-169.197.143.223-0214
       - 🏁RELAY-104.21.91.112-5163
+      - 🏁RELAY-104.21.91.112-5160
+      - "🇺🇸 美国 | USA #2"
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸 美国 | USA #12"
       - 🏁RELAY-104.20.28.74-1374
@@ -523,26 +523,26 @@ proxy-groups:
     interval: 300
     lazy: false
     proxies:
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US_18|1.9MB/s
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇺🇸US_19|2.2MB/s
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 🏁RELAY-104.21.91.112-5160
-      - AutoAiVPN1557968
-      - 🏁RELAY-104.18.8.83-1013
       - 🏁RELAY-104.21.91.112-5165
-      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_19|2.2MB/s
       - 🏁RELAY-104.18.42.163-0442
-      - 🏁RELAY-104.26.13.31-1375
-      - 🇺🇸 美国 | USA
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
       - ☁️ Cloudflare 0664
-      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_18|1.9MB/s
+      - 🏁RELAY-104.26.13.31-1375
       - 🏁RELAY-104.16.73.213-1081
+      - AutoAiVPN1557968
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸 美国 | USA
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
       - 🇺🇸US-169.197.143.223-0214
       - 🏁RELAY-104.21.91.112-5163
+      - 🏁RELAY-104.21.91.112-5160
+      - "🇺🇸 美国 | USA #2"
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸 美国 | USA #12"
       - 🏁RELAY-104.20.28.74-1374
@@ -566,26 +566,26 @@ proxy-groups:
       - REJECT
       - 🚀 节点选择
       - ⚡ 自动选择
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US_18|1.9MB/s
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇺🇸US_19|2.2MB/s
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 🏁RELAY-104.21.91.112-5160
-      - AutoAiVPN1557968
-      - 🏁RELAY-104.18.8.83-1013
       - 🏁RELAY-104.21.91.112-5165
-      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_19|2.2MB/s
       - 🏁RELAY-104.18.42.163-0442
-      - 🏁RELAY-104.26.13.31-1375
-      - 🇺🇸 美国 | USA
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
       - ☁️ Cloudflare 0664
-      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_18|1.9MB/s
+      - 🏁RELAY-104.26.13.31-1375
       - 🏁RELAY-104.16.73.213-1081
+      - AutoAiVPN1557968
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸 美国 | USA
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
       - 🇺🇸US-169.197.143.223-0214
       - 🏁RELAY-104.21.91.112-5163
+      - 🏁RELAY-104.21.91.112-5160
+      - "🇺🇸 美国 | USA #2"
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸 美国 | USA #12"
       - 🏁RELAY-104.20.28.74-1374
@@ -606,26 +606,26 @@ proxy-groups:
       - ⚡ 自动选择
       - DIRECT
       - REJECT
-      - 🇸🇬[www.v2nodes.com] trojan-SG-...
-      - 🇺🇸US_18|1.9MB/s
-      - 🇪🇸ES_1|1.8MB/s
-      - 🇪🇸ES_2|2.0MB/s
-      - 🇺🇸US_15|2.3MB/s
-      - 🇺🇸US_19|2.2MB/s
-      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
-      - 🏁RELAY-104.21.91.112-5160
-      - AutoAiVPN1557968
-      - 🏁RELAY-104.18.8.83-1013
       - 🏁RELAY-104.21.91.112-5165
-      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_19|2.2MB/s
       - 🏁RELAY-104.18.42.163-0442
-      - 🏁RELAY-104.26.13.31-1375
-      - 🇺🇸 美国 | USA
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
       - ☁️ Cloudflare 0664
-      - "🇺🇸 美国 | USA #2"
+      - 🏁RELAY-104.18.8.83-1013
+      - 🏁RELAY-141.193.213.20-1185
+      - 🇺🇸US_18|1.9MB/s
+      - 🏁RELAY-104.26.13.31-1375
       - 🏁RELAY-104.16.73.213-1081
+      - AutoAiVPN1557968
+      - 🇪🇸ES_2|2.0MB/s
+      - 🇺🇸 美国 | USA
+      - 🇪🇸ES_1|1.8MB/s
+      - 🇺🇸US_15|2.3MB/s
+      - 🇸🇬[www.v2nodes.com] trojan-SG-...
       - 🇺🇸US-169.197.143.223-0214
       - 🏁RELAY-104.21.91.112-5163
+      - 🏁RELAY-104.21.91.112-5160
+      - "🇺🇸 美国 | USA #2"
       - "🇺🇸 美国 | USA #3"
       - "🇺🇸 美国 | USA #12"
       - 🏁RELAY-104.20.28.74-1374
