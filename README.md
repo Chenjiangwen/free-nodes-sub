@@ -1,58 +1,56 @@
-# free-nodes-sub
+# 免费节点订阅中心
 
-免费节点订阅中心：公开免费 Clash Meta 订阅，由 Muse 空间测试生成。
+更新时间：2026-12-09 15:42 CST（上次检测：2026-12-09 15:42:40 CST）｜数据来源：免费节点订阅中心 Space，12 个公开免费订阅源，候选 10,320 个节点，保留参考分前 1000 个。
 
-更新时间：2026-12-09 13:42:16 CST（2026-12-09 05:42:16 UTC）
+## 订阅链接（Clash Meta 可直接导入，匿名访问无需登录）
 
-## 订阅链接（链接不变，内容随更新）
-
-- 全部节点 293 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml
-- 实测最快 30 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml
-- ChatGPT 地区推测可用 276 个：https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml
-
-在 Clash Meta 里粘贴上面任一链接导入；开了自动更新后会定期拉取新内容，不用重新导入。
-
-节点页：https://chenjiangwen.github.io/free-nodes-sub/ （需在仓库 Settings > Pages 开启后访问），或直接看仓库里的 index.html。
-
-## 最快 30 个节点
-
-| # | 节点 | 协议 | 国家/地区 | 参考分 | 实测延迟 | 解锁推测 | 上次检测 |
-|---|---|---|---|---|---|---|---|
-| 1 | 日本3|@ripaojiedian | vless | Japan | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 2 | 🇺🇸US-137.184.89.151-0107 | ss | United States | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 3 | 爱沙尼亚+V2CROSS.COM | vless | Estonia | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 4 | 日本2|@ripaojiedian | vless | Japan | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 5 | 美国3|@ripaojiedian | vless | United States | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 6 | 🇮🇹IT-202.50.253.36-0140 | ss | Italy | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 7 | 🇮🇹IT-202.50.253.90-0171 | ss | Italy | 77 | 5ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 8 | 美国1|@ripaojiedian | vless | United States | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 9 | 🇬🇧GB-82.38.31.213-0158 | ss | Netherlands | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 10 | 🇮🇹IT-202.50.253.99-0145 | ss | Italy | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 11 | 🇮🇹IT-202.50.253.63-0142 | ss | Italy | 77 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 12 | 🇳🇱[www.v2nodes.com] vless-NL-1... #1 | vless | Finland | 72 | 6ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 13 | 台湾1|@ripaojiedian | trojan | Taiwan | 84 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 14 | 🏳[www.v2nodes.com] vless- #7 | vless | United States | 79 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 15 | 🇸🇬[www.v2nodes.com] vless-SG-1... | vless | United States | 79 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 16 | 日本4|@ripaojiedian | vless | Japan | 77 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 17 | github.com/freefq - 美国Fastly全球Anycast节点 13 | vmess | United States | 74 | 8ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 18 | github.com/freefq - 美国CloudFlare公司CDN节点 4 | vmess | United States | 82 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 19 | 🏳[www.v2nodes.com] vless- #2 | vless | United States | 79 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 20 | 🇭🇷[www.v2nodes.com] vless-HR-1... #1 | vless | Croatia | 73 | 9ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 21 | 🇸🇬[www.v2nodes.com] vless-SG-9... #1 | vless | United States | 87 | 10ms | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 22 | 罗马尼亚+V2CROSS.COM | hysteria2 | Netherlands | 84 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 23 | 美国+CloudFlare节点 | vless | United States | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 24 | 新西兰+V2CROSS.COM | ss | Italy | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 25 | 罗马尼亚+V2CROSS.COM #2 | hysteria2 | Netherlands | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 26 | 新西兰+V2CROSS.COM #2 | ss | Italy | 82 | 未测 | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 27 | @VPsave #2 | hysteria2 | Germany | 79 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 28 | 🇺🇸 美国 | USA 4 | hysteria2 | United States | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 29 | 🇺🇸139909 | ⚡️Telegram = t.me/S... | hysteria2 | United States | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
-| 30 | @OutlineReleasedKey | hysteria2 | Poland | 77 | 未测（UDP） | ChatGPT、Gemini、YouTube | 2026-12-09 05:42:26 |
+- 全部节点（1000 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/all.yaml)
+- 参考分前 30 个（参考分排序，非延迟排序）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/fastest.yaml)
+- ChatGPT 地区推测可用（1000 个）：[https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml](https://raw.githubusercontent.com/Chenjiangwen/free-nodes-sub/main/chatgpt.yaml)
 
 ## 数据说明
 
-- 来源：Muse 空间「免费节点订阅中心」每 2 小时从 6 个公开免费来源抓取、去重、合并（Pawdroid、ermaozi 订阅聚合、freefq、ripaojiedian、V2RayAggregator、ermaozi Clash 配置）；仅含公开免费节点，不含付费/私有订阅。
-- 参考分：域名解析、服务器国家、域名 HTTPS 可达性/耗时；解锁为按地区推测，非实测。
-- 实测延迟：空间一键批量测试，仅测参考分最高的前 40 个节点；最快 30 个里实测 21 个、其余 9 个为参考补齐；UDP 协议节点 TCP 直连测不了。
-- hysteria/hysteria2 的 up/down 为默认值（10/100 Mbps），仅用于 Clash 校验，非实测带宽。
-- GitHub Actions 自动检测已于 2026-12-09 停用，本仓库文件以空间版本为准。
+- 只做参考检测（域名解析、服务器国家、域名 HTTPS 可达性/耗时、参考分），不直连测速；延迟请在 Clash Meta 的代理页本地测速后选择。
+- “参考分前 30 个”按参考分排序，不是实测延迟排序。
+- hysteria / hysteria2 的 up / down 为默认值（10 Mbps / 100 Mbps），不是实测带宽，仅为满足 Clash 配置格式要求。
+- 解锁（ChatGPT / Gemini / YouTube）为地区推测，未做实测；全部 1000 个节点地区推测均可用。
+- HTTPS 参考耗时是域名 HTTPS 可达性探测的耗时，不是节点延迟；无域名的 IP 型节点为空。
+- 8 个重名节点已加“ (2)”后缀以保证配置可通过 Mihomo 校验；节点数以解析后的 proxies 计（1000 / 30 / 1000）。
+- 本仓库为快照，Space 每 2 小时自动刷新，GitHub 文件需手动重新推送才会更新。
+
+## 参考分前 30 个
+
+| # | 节点名 | 协议 | 国家 | 服务器 | 端口 | 参考分 | HTTPS 参考耗时 |
+|---|--------|------|------|--------|------|--------|----------------|
+| 1 | 🇸🇬[www.v2nodes.com] trojan-SG-... | trojan | 美国 (US) | www.wto.org | 8443 | 92 | 974 ms |
+| 2 | 🇺🇸US_18\|1.9MB/s | vless | 美国 (US) | rrrrr.260920-006.ccwu.cc | 443 | 92 | 1207 ms |
+| 3 | 🇪🇸ES_1\|1.8MB/s | vless | 美国 (US) | demsnp.welnax.ir | 2087 | 92 | 1253 ms |
+| 4 | 🇪🇸ES_2\|2.0MB/s | vless | 美国 (US) | demsnp.welnax.ir | 2087 | 92 | 1253 ms |
+| 5 | 🇺🇸US_15\|2.3MB/s | vless | 美国 (US) | ssss.22299999.xyz | 443 | 92 | 1405 ms |
+| 6 | 🇺🇸US_19\|2.2MB/s | vless | 美国 (US) | bb.1111-08.ccwu.cc | 443 | 92 | 1435 ms |
+| 7 | 🇸🇬[www.v2nodes.com] vless-SG-9... #1 | vless | 美国 (US) | www.gov.se | 8080 | 92 | 1478 ms |
+| 8 | 🏁RELAY-104.21.91.112-5160 | trojan | 美国 (US) | hk1.sanfen001.pics | 443 | 87 | 503 ms |
+| 9 | AutoAiVPN1557968 | vless | 美国 (US) | courses.mftplus.qzz.io | 2096 | 87 | 542 ms |
+| 10 | 🏁RELAY-104.18.8.83-1013 | trojan | 美国 (US) | www.calmlunch.com | 443 | 87 | 574 ms |
+| 11 | 🏁RELAY-104.21.91.112-5165 | trojan | 美国 (US) | kr2.sanfen001.pics | 443 | 87 | 649 ms |
+| 12 | 🏁RELAY-141.193.213.20-1185 | vmess | 美国 (US) | news.zoom.us | 8443 | 87 | 675 ms |
+| 13 | 🏁RELAY-104.18.42.163-0442 | vmess | 美国 (US) | www.shopify.com | 443 | 87 | 708 ms |
+| 14 | 🏁RELAY-104.26.13.31-1375 | vmess | 美国 (US) | ip.sb | 2086 | 87 | 726 ms |
+| 15 | 🇺🇸 美国 \| USA | vless | 美国 (US) | q0.w-9.de5.net | 443 | 87 | 751 ms |
+| 16 | ☁️ Cloudflare 0664 | trojan | 美国 (US) | floral-grass-aa1e.dianawpewpek1.workers.dev | 443 | 87 | 755 ms |
+| 17 | 🇺🇸 美国 \| USA #2 | vless | 美国 (US) | q9.w-9.de5.net | 443 | 87 | 781 ms |
+| 18 | 🏁RELAY-104.16.73.213-1081 | trojan | 美国 (US) | ip.myip2.qzz.io | 443 | 87 | 784 ms |
+| 19 | 🇺🇸US-169.197.143.223-0214 | vmess | 德国 (DE) | avgobeat.org | 443 | 87 | 790 ms |
+| 20 | 🏁RELAY-104.21.91.112-5163 | trojan | 美国 (US) | jp2.sanfen001.pics | 443 | 87 | 820 ms |
+| 21 | 🇺🇸 美国 \| USA #3 | vless | 美国 (US) | b7.c0-8.ccwu.cc | 443 | 87 | 885 ms |
+| 22 | 🇺🇸 美国 \| USA #12 | vless | 美国 (US) | hhh-73a.pages.dev | 443 | 87 | 887 ms |
+| 23 | 🏁RELAY-104.20.28.74-1374 | vmess | 美国 (US) | icook.tw | 2086 | 87 | 891 ms |
+| 24 | 🇺🇸 美国 \| USA #4 | vless | 美国 (US) | t9.w-9.de5.net | 443 | 87 | 956 ms |
+| 25 | 🇺🇸 美国 \| USA #5 | vless | 美国 (US) | n1.w-9.de5.net | 443 | 87 | 1023 ms |
+| 26 | 🇺🇸 美国 \| USA #6 | vless | 美国 (US) | r7.w-9.de5.net | 443 | 87 | 1105 ms |
+| 27 | vless-2119121911 | vless | 美国 (US) | aisplay.ais.co.th | 80 | 87 | 1119 ms |
+| 28 | 🇺🇸 美国 \| USA #7 | vless | 美国 (US) | q4.w-9.de5.net | 443 | 87 | 1127 ms |
+| 29 | 🏁RELAY-172.64.155.209-0680 | vmess | 美国 (US) | chatgpt.com | 8443 | 87 | 1141 ms |
+| 30 | 🇺🇸 美国 \| USA #8 | vless | 美国 (US) | n3.20260926-0x.ccwu.cc | 443 | 87 | 1147 ms |
+
+完整 1000 个节点见 [index.html](https://chenjiangwen.github.io/free-nodes-sub/)（需开启 GitHub Pages）或仓库内的 index.html。
