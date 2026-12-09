@@ -1,0 +1,63 @@
+{
+  "stats": {
+    "parsed_unique": 9457,
+    "tcp_alive": 5785,
+    "mihomo_alive": 104,
+    "method": "mihomo",
+    "all": 104,
+    "fastest": 30,
+    "chatgpt": 17,
+    "updated_utc": "2026-12-09 05:40:06",
+    "duration_sec": 116.8
+  },
+  "per_source": [
+    [
+      "Pawdroid 免费节点",
+      10
+    ],
+    [
+      "ermaozi 订阅聚合",
+      373
+    ],
+    [
+      "freefq 免费节点",
+      14
+    ],
+    [
+      "ripaojiedian 免费节点",
+      11
+    ],
+    [
+      "V2RayAggregator 聚合",
+      4416
+    ],
+    [
+      "ermaozi Clash 配置",
+      313
+    ],
+    [
+      "AutoMergePublicNodes",
+      281
+    ],
+    [
+      "morpheusadam best 2000",
+      1643
+    ],
+    [
+      "Au1rxx free-vpn clash",
+      1706
+    ],
+    [
+      "OpenRay 有效节点",
+      5594
+    ],
+    [
+      "roosterkid openproxylist",
+      111
+    ],
+    [
+      "Barabama FreeNodes merged",
+      327
+    ]
+  ]
+}
