@@ -1,7 +1,8 @@
-# 实测最快 30 个（本机实测延迟最低）
-# 实测时间：2026-12-09 17:09 CST
+# 实测最快节点 前 30 个
+# 实测时间：2026-12-09T17:27:20+0800
 # 测试方：用户本机 Clash Verge（中国本地实测，非服务器侧参考分）
-# 测试方法：gstatic generate_204 直连测速，超时 5s；共测 1003 个节点，365 个可用，取延迟最低 30 个
+# 测试方法：gstatic generate_204 直连测速，超时 5s；共测 368 个节点，341 个可用
+# 按延迟从低到高排序
 # Generated in-space by 免费节点订阅中心; conversion template adapted
 # from SubBoost (AGPL-3.0): https://github.com/SubBoost/subboost
 mixed-port: 7890
@@ -161,519 +162,6 @@ geox-url:
   geosite: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat
   mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/country.mmdb
   asn: https://github.com/xishang0128/geoip/releases/download/latest/GeoLite2-ASN.mmdb
-proxies:
-- name: SOCKS5 103.248.150.50
-  type: socks5
-  server: 103.248.150.50
-  port: 42000
-  udp: true
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: SOCKS5 103.248.150.238
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
-  udp: true
-  username: tB4vN7qP
-  password: J5rM2xL9
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2125348505
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: vless-2115999813
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: vless-2116347080
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: hysteria2-1827145159
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  port: 443
-  server: 8.209.247.109
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- name: '🏳[www.v2nodes.com] ss- #10'
-  type: ss
-  server: 47.245.40.193
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: hysteria2-2063831135
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- name: 🇯🇵JP-168.138.205.100-0242
-  type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: hysteria2-2076600409
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: vless-2128501575
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-  server: 23.175.24.62
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2129329428
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- name: hysteria2-1832765364
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 160.187.100.109
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- name: hysteria2-1828371338
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- cipher: aes-256-cfb
-  name: shadowsocks-2113105133
-  password: amazonskr05
-  port: 443
-  server: 3.36.122.11
-  type: ss
-  udp: true
-- name: HTTP twmoon1-cdn-route.couldflare-cdn.com
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-  udp: false
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-- client-fingerprint: edge
-  name: vless-2078101884
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  server: 46.250.250.149
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- cipher: rc4-md5
-  name: shadowsocks-1827963019
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.199.172.224
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1863422780
-  network: tcp
-  port: 18000
-  server: 149.88.23.202
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- name: 🇸🇬SG-149.88.106.73-0176
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬SG-68.183.227.4-0183
-  type: ss
-  server: 68.183.227.4
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1828226964
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.236
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1828227303
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.45
-  type: ss
-  udp: true
-- name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: hysteria2-2063831133
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-  udp: true
-  up: 10 Mbps
-  down: 100 Mbps
-- client-fingerprint: safari
-  name: vless-2122755745
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  server: 151.245.106.49
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-- alterId: 0
-  cipher: auto
-  name: vmess-1827161063
-  network: tcp
-  port: 18000
-  server: 149.88.23.207
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1944355335
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-proxy-groups:
-- name: 🚀 节点选择
-  type: select
-  proxies:
-  - ⚡ 自动选择
-  - DIRECT
-  - REJECT
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
-- name: ⚡ 自动选择
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  lazy: false
-  proxies:
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
-- name: 🛑 广告拦截
-  type: select
-  proxies:
-  - REJECT
-  - DIRECT
-  - 🚀 节点选择
-- name: 🏠 私有网络
-  type: select
-  proxies:
-  - DIRECT
-  - REJECT
-  - 🚀 节点选择
-  - ⚡ 自动选择
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
-- name: 🔒 国内服务
-  type: select
-  proxies:
-  - DIRECT
-  - REJECT
-  - 🚀 节点选择
-  - ⚡ 自动选择
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
-- name: 🌍 非中国
-  type: select
-  proxies:
-  - 🚀 节点选择
-  - ⚡ 自动选择
-  - DIRECT
-  - REJECT
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
-- name: 🐟 漏网之鱼
-  type: select
-  proxies:
-  - 🚀 节点选择
-  - ⚡ 自动选择
-  - DIRECT
-  - REJECT
-  - SOCKS5 103.248.150.50
-  - SOCKS5 103.248.150.238
-  - vless-2125348505
-  - vless-2115999813
-  - vless-2116347080
-  - hysteria2-1827145159
-  - '🏳[www.v2nodes.com] ss- #10'
-  - hysteria2-2063831135
-  - 🇯🇵JP-168.138.205.100-0242
-  - hysteria2-2076600409
-  - vless-2128501575
-  - vless-2129329428
-  - hysteria2-1832765364
-  - hysteria2-1828371338
-  - shadowsocks-2113105133
-  - HTTP twmoon1-cdn-route.couldflare-cdn.com
-  - vless-2078101884
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - shadowsocks-1827963019
-  - vmess-1863422780
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - shadowsocks-1828226964
-  - shadowsocks-1828227303
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - hysteria2-2063831133
-  - vless-2122755745
-  - vmess-1827161063
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - vmess-1944355335
 rule-providers:
   category-ads-all:
     type: http
@@ -733,3 +221,528 @@ rules:
 - RULE-SET,geolocation-!cn,🌍 非中国
 - RULE-SET,cn,🔒 国内服务
 - MATCH,🐟 漏网之鱼
+proxies:
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2115999813
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  server: 23.175.24.78
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2128501575
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  server: 23.175.24.62
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2129329428
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- name: SOCKS5 103.248.150.50
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2116347080
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2125348505
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- name: 🇯🇵JP-168.138.205.100-0242
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: SOCKS5 103.248.150.238
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  udp: true
+  username: tB4vN7qP
+  password: J5rM2xL9
+- name: hysteria2-1827145159
+  password: usqmqUKJFIlCmvkCNSY64L3k
+  port: 443
+  server: 8.209.247.109
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: hysteria2-2063831135
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: '🏳[www.v2nodes.com] ss- #10'
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: hysteria2-2076600409
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: 🇯🇵JP-84.247.155.196-0230
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: hysteria2-1828371338
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- name: hysteria2-1832765364
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- client-fingerprint: edge
+  name: vless-2078101884
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  server: 46.250.250.149
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+- name: HTTP twmoon1-cdn-route.couldflare-cdn.com
+  type: http
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  port: 1443
+  udp: false
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+- name: hysteria2-1853488242
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- cipher: aes-256-cfb
+  name: shadowsocks-2113105133
+  password: amazonskr05
+  port: 443
+  server: 3.36.122.11
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2109930787
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.106.72
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: safari
+  name: vless-2122755745
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+- alterId: 0
+  cipher: auto
+  name: vmess-1863422780
+  network: tcp
+  port: 18000
+  server: 149.88.23.202
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: hysteria2-2063831133
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+  udp: true
+  up: 10 Mbps
+  down: 100 Mbps
+- alterId: 0
+  cipher: auto
+  name: vmess-1827161063
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1828227303
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.45
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2127156349
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- cipher: rc4-md5
+  name: shadowsocks-1870576255
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.73
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1870576189
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
+  type: ss
+  udp: true
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
+- name: ⚡ 自动选择
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  lazy: false
+  proxies:
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
+- name: 🛑 广告拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+  - 🚀 节点选择
+- name: 🏠 私有网络
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
+- name: 🔒 国内服务
+  type: select
+  proxies:
+  - DIRECT
+  - REJECT
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
+- name: 🌍 非中国
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ⚡ 自动选择
+  - DIRECT
+  - REJECT
+  - vless-2115999813
+  - vless-2128501575
+  - vless-2129329428
+  - SOCKS5 103.248.150.50
+  - vless-2116347080
+  - vless-2125348505
+  - 🇯🇵JP-168.138.205.100-0242
+  - SOCKS5 103.248.150.238
+  - hysteria2-1827145159
+  - hysteria2-2063831135
+  - '🏳[www.v2nodes.com] ss- #10'
+  - hysteria2-2076600409
+  - 🇯🇵JP-84.247.155.196-0230
+  - hysteria2-1828371338
+  - hysteria2-1832765364
+  - vless-2078101884
+  - HTTP twmoon1-cdn-route.couldflare-cdn.com
+  - hysteria2-1853488242
+  - shadowsocks-2113105133
+  - vless-2109930787
+  - vless-2122755745
+  - vmess-1863422780
+  - hysteria2-2063831133
+  - vmess-1827161063
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - shadowsocks-1828227303
+  - vless-2127156349
+  - shadowsocks-1870576255
+  - shadowsocks-1870576189
