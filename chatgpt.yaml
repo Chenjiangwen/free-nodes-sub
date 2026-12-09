@@ -374,6 +374,8 @@ proxies:
     udp: true
     sni: buch-3.turbo-tunnel.com
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "新西兰+V2CROSS.COM #2"
     type: ss
     server: 202.50.253.90
@@ -388,6 +390,8 @@ proxies:
     password: a4b069f8-c87a-424a-a196-46743963f06c
     udp: true
     sni: big2.cf-data-sync.ru
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@VPsave #2"
     type: hysteria2
     server: dc1.evilnet.lat
@@ -395,6 +399,8 @@ proxies:
     password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
     udp: true
     sni: dc1.evilnet.lat
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 德国+阿里云
     type: ss
     server: 47.254.149.216
@@ -412,6 +418,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
     type: hysteria2
     server: 54.213.89.22
@@ -420,12 +428,16 @@ proxies:
     udp: true
     sni: vk.com
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@OutlineReleasedKey"
     type: hysteria2
     server: 91.211.27.231
     port: 42848
     password: 04920673-035c-410d-94e4-5b1469d3fb6f
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 日本2|@ripaojiedian
     type: vless
     server: 139.162.91.247
@@ -468,6 +480,8 @@ proxies:
     udp: true
     sni: iosapps.itunes.apple.com
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "德国+阿里云 #2"
     type: ss
     server: 47.254.149.88
@@ -482,6 +496,8 @@ proxies:
     password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
     udp: true
     sni: us.oneokser.com
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🪔3@oneclickvpnkeys
     type: hysteria2
     server: 45.139.196.56
@@ -489,6 +505,8 @@ proxies:
     password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
     udp: true
     sni: edge1.oneokser.com
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🪔5@oneclickvpnkeys
     type: hysteria2
     server: 45.139.196.59
@@ -496,6 +514,8 @@ proxies:
     password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
     udp: true
     sni: proxy.oneokser.com
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🪔7@oneclickvpnkeys
     type: hysteria2
     server: 45.139.196.60
@@ -503,6 +523,8 @@ proxies:
     password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
     udp: true
     sni: cache.oneokser.com
+    up: 10 Mbps
+    down: 100 Mbps
   - name: Telegram:@v2rayng3
     type: hysteria2
     server: 31.76.80.69
@@ -512,6 +534,8 @@ proxies:
     sni: fiproxy1.lockdwn.com
     obfs: salamander
     obfs-password: uw9b2qq5rx
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@v2ray_phoenix"
     type: hysteria2
     server: 128.140.7.223
@@ -521,6 +545,8 @@ proxies:
     sni: dash.mahdighofran.xyz
     obfs: salamander
     obfs-password: ovhugc2itg9w5jyx
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@appsooner کانال تلگرام 🕊️"
     type: hysteria2
     server: 216.73.157.142
@@ -530,6 +556,8 @@ proxies:
     sni: 216.73.157.142
     obfs: salamander
     obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "🇰🇷 韩国 | KOR #1"
     type: hysteria2
     server: 3.36.109.24
@@ -538,6 +566,8 @@ proxies:
     udp: true
     sni: www.bing.com
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@VPsave"
     type: hysteria2
     server: 192.9.179.140
@@ -546,6 +576,8 @@ proxies:
     udp: true
     sni: cn.cremedelamer.com
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@OutlineReleasedKey #2"
     type: hysteria2
     server: 128.254.186.163
@@ -553,6 +585,8 @@ proxies:
     password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
     udp: true
     sni: mother-earth.fyi
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.213-0158
     type: ss
     server: 82.38.31.213
@@ -567,6 +601,8 @@ proxies:
     password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
     udp: true
     sni: mother-earth.fyi
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@OutlineReleasedKey #4"
     type: hysteria2
     server: 128.254.186.38
@@ -574,6 +610,8 @@ proxies:
     password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
     udp: true
     sni: mother-earth.fyi
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.203-0259
     type: ss
     server: 82.38.31.203
@@ -588,6 +626,8 @@ proxies:
     password: 9acefc01-f649-42f8-a09e-9d62414f140b
     udp: true
     sni: docs.blog-forme.ru
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.216-0130
     type: ss
     server: 82.38.31.216
@@ -603,6 +643,8 @@ proxies:
     udp: true
     sni: www.lovelive-anime.jp
     skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🩵+@Azarakhsh_Proxy+🩷
     type: hysteria2
     server: 179.61.132.96
@@ -613,6 +655,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: KevinZakarian
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-185.176.206.9-0118
     type: ss
     server: 185.176.206.9
@@ -627,6 +671,8 @@ proxies:
     password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
     udp: true
     sni: de2.substituteme.space
+    up: 10 Mbps
+    down: 100 Mbps
   - name: Telegram@vpnjey
     type: hysteria2
     server: 179.61.138.145
@@ -637,6 +683,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #1"
     type: hysteria2
     server: 179.61.138.145
@@ -647,6 +695,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #2"
     type: hysteria2
     server: 179.61.138.145
@@ -657,6 +707,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇳🇱NL-193.29.139.198-0151
     type: ss
     server: 193.29.139.198
@@ -674,6 +726,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #5"
     type: hysteria2
     server: 179.61.138.145
@@ -684,6 +738,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #7"
     type: hysteria2
     server: 179.61.138.145
@@ -694,6 +750,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.207-0163
     type: ss
     server: 82.38.31.207
@@ -715,6 +773,8 @@ proxies:
     password: a4b069f8-c87a-424a-a196-46743963f06c
     udp: true
     sni: big2.cf-data-sync.ru
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸US-149.40.57.134-0152
     type: ss
     server: 149.40.57.134
@@ -736,6 +796,8 @@ proxies:
     password: ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7
     udp: true
     sni: speedtestmark.com
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇮🇹IT-202.50.253.54-0150
     type: ss
     server: 202.50.253.54
@@ -753,6 +815,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇮🇹IT-202.50.253.27-0144
     type: ss
     server: 202.50.253.27
@@ -770,6 +834,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: "@JavidnamanIran-Javid-SHAH-KingRezaPahlavi"
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🪔12@oneclickvpnkeys
     type: hysteria2
     server: 95.216.27.15
@@ -780,6 +846,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: RdUhzis2KPCYxV3y
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇮🇹IT-202.50.253.45-0149
     type: ss
     server: 202.50.253.45
@@ -794,6 +862,8 @@ proxies:
     password: d4ca9415f0eac7897472e1e5b86d2e96
     udp: true
     sni: promo.betust.net
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇮🇹IT-202.50.253.81-0160
     type: ss
     server: 202.50.253.81
@@ -810,6 +880,8 @@ proxies:
     sni: 130.49.179.132
     obfs: salamander
     obfs-password: dh3z8n838utg9hi7
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@confiig_hub #1"
     type: hysteria2
     server: 130.49.161.70
@@ -819,6 +891,8 @@ proxies:
     sni: hy2.aspidnet.xyz
     obfs: salamander
     obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
+    up: 10 Mbps
+    down: 100 Mbps
   - name: برای اتصال دائمی جوین شو🫟 Tele...
     type: hysteria2
     server: 49.12.106.247
@@ -828,6 +902,8 @@ proxies:
     sni: 49.12.106.247
     obfs: salamander
     obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #9"
     type: hysteria2
     server: 179.61.138.145
@@ -838,6 +914,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.110.60.9-0157
     type: ss
     server: 82.110.60.9
@@ -855,6 +933,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #13"
     type: hysteria2
     server: 179.61.138.145
@@ -865,6 +945,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇦🇪AE-151.241.19.29-0124
     type: ss
     server: 151.241.19.29
@@ -889,6 +971,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #17"
     type: hysteria2
     server: 179.61.138.145
@@ -899,6 +983,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇸🇬SG-149.88.107.74-0146
     type: ss
     server: 149.88.107.74
@@ -916,6 +1002,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: Telegram@vpnjey
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🏳[www.v2nodes.com] vless-
     type: vless
     server: 95.174.68.188
@@ -1401,15 +1489,6 @@ proxies:
     cipher: chacha20-ietf-poly1305
     password: 36ZCHeabUSfKjfQEvJ4HDV
     udp: true
-  - alpn:
-      - h3
-    name: https://alvin9999.com
-    port: 24667
-    server: 62.210.124.132
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    udp: true
   - name: github.com/freefq - 印度 2
     type: vmess
     server: 202.78.162.5
@@ -1434,6 +1513,8 @@ proxies:
     sni: www.microsoft.com
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸US-45.86.51.18-0108
     type: ss
     server: 45.86.51.18
@@ -1465,6 +1546,8 @@ proxies:
     sni: www.microsoft.com
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸US-185.230.230.18-0111
     type: ss
     server: 185.230.230.18
@@ -1781,6 +1864,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #6"
     obfs: salamander
     obfs-password: Telegram@vpnjey
@@ -1792,6 +1877,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #8"
     obfs: salamander
     obfs-password: Telegram@vpnjey
@@ -1803,6 +1890,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.212-0148
     type: ss
     server: 82.38.31.212
@@ -1833,6 +1922,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸US-138.199.42.68-0264
     type: ss
     server: 138.199.42.68
@@ -1849,6 +1940,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.190-0129
     type: ss
     server: 82.38.31.190
@@ -1902,6 +1995,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Telegram@vpnjey #12"
     obfs: salamander
     obfs-password: Telegram@vpnjey
@@ -1913,6 +2008,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇺🇸US-84.20.27.183-0109
     type: ss
     server: 84.20.27.183
@@ -1938,6 +2035,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇬🇧GB-82.38.31.187-0263
     type: ss
     server: 82.38.31.187
@@ -1966,6 +2065,8 @@ proxies:
     tls: false
     type: hysteria2
     udp: true
+    up: 10 Mbps
+    down: 100 Mbps
   - name: 🇨🇦CA-137.184.174.93-0272
     type: ss
     server: 137.184.174.93
@@ -2505,6 +2606,8 @@ proxies:
     password: 96c05d38-f509-4968-8970-4a11918983ec
     udp: true
     sni: pl.alderfield.apruxdomain.xyz
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@OutlineReleasedKey #6"
     type: hysteria2
     server: se-reserv.alderfield.apruxdomain.xyz
@@ -2512,6 +2615,8 @@ proxies:
     password: 96c05d38-f509-4968-8970-4a11918983ec
     udp: true
     sni: se-reserv.alderfield.apruxdomain.xyz
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "@MigMigVPNSHOP"
     type: hysteria2
     server: itxa1poj.zibayeman.com
@@ -2521,6 +2626,8 @@ proxies:
     sni: itxa1poj.zibayeman.com
     obfs: salamander
     obfs-password: 3o2w8n0teyh0syjs
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Channel : @Daily_Configs"
     type: hysteria2
     server: mahan.drag0n.ir
@@ -2531,6 +2638,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: yrv38qwan34ik795
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "Channel : @Daily_Configs #1"
     type: hysteria2
     server: mahan.drag0n.ir
@@ -2541,6 +2650,8 @@ proxies:
     skip-cert-verify: true
     obfs: salamander
     obfs-password: yrv38qwan34ik795
+    up: 10 Mbps
+    down: 100 Mbps
   - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #4"
     network: ws
     port: 80
@@ -2739,7 +2850,6 @@ proxy-groups:
       - 🇨🇦CA-51.222.136.236-0204
       - 德国+V2CROSS.COM
       - github.com/freefq - 俄罗斯 1
-      - https://alvin9999.com
       - github.com/freefq - 印度 2
       - "https://alvin9999.com #1"
       - 🇺🇸US-45.86.51.18-0108
@@ -3022,7 +3132,6 @@ proxy-groups:
       - 🇨🇦CA-51.222.136.236-0204
       - 德国+V2CROSS.COM
       - github.com/freefq - 俄罗斯 1
-      - https://alvin9999.com
       - github.com/freefq - 印度 2
       - "https://alvin9999.com #1"
       - 🇺🇸US-45.86.51.18-0108
@@ -3312,7 +3421,6 @@ proxy-groups:
       - 🇨🇦CA-51.222.136.236-0204
       - 德国+V2CROSS.COM
       - github.com/freefq - 俄罗斯 1
-      - https://alvin9999.com
       - github.com/freefq - 印度 2
       - "https://alvin9999.com #1"
       - 🇺🇸US-45.86.51.18-0108
@@ -3599,7 +3707,6 @@ proxy-groups:
       - 🇨🇦CA-51.222.136.236-0204
       - 德国+V2CROSS.COM
       - github.com/freefq - 俄罗斯 1
-      - https://alvin9999.com
       - github.com/freefq - 印度 2
       - "https://alvin9999.com #1"
       - 🇺🇸US-45.86.51.18-0108
