@@ -1,4 +1,4 @@
-# 实测最快 10 个
+# 实测最快 30 个（实测 16 个，其余参考补齐）
 # Generated in-space by 免费节点订阅中心; conversion template adapted
 # from SubBoost (AGPL-3.0): https://github.com/SubBoost/subboost
 mixed-port: 7890
@@ -281,6 +281,214 @@ proxies:
         Host: cdn.plumstatic.com
       path: /ws
     udp: true
+  - name: 台湾1|@ripaojiedian
+    type: trojan
+    server: zhilegelian444.bpca2026.top
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    sni: zhilegelian444.bpca2026.top
+    udp: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+    type: vless
+    server: www.gov.se
+    port: 8080
+    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+    udp: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+  - alpn:
+      - h2
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: mobile.api.Event
+    name: "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+    network: grpc
+    port: 443
+    server: shop-2pbd.sagereef.org
+    servername: shop-2pbd.sagereef.org
+    tls: true
+    type: vless
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    udp: true
+  - name: "🏳[www.v2nodes.com] vless- #2"
+    type: vless
+    server: kozel.cc.cd
+    port: 443
+    uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
+    udp: true
+    network: ws
+    ws-opts:
+      path: /118.151.222.66=17317fp=chromefp=chromesecurity=tls
+      headers:
+        Host: kozel.cc.cd
+  - name: github.com/freefq - 美国CloudFlare公司CDN节点 4
+    type: vmess
+    server: www.darkroom.lol
+    port: 8080
+    uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
+    alterId: 0
+    cipher: auto
+    udp: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: www.darkroom.lol
+  - client-fingerprint: chrome
+    name: "🏳[www.v2nodes.com] vless- #7"
+    network: ws
+    port: 443
+    server: cdn2.plumstatic.com
+    servername: cdn2.plumstatic.com
+    tls: true
+    type: vless
+    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    ws-opts:
+      headers:
+        Host: cdn2.plumstatic.com
+      path: /ws
+    udp: true
+  - name: 美国 Akamai科技公司CDN网络节点
+    type: vmess
+    server: 172.236.252.162
+    port: 443
+    uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+    alterId: 0
+    cipher: auto
+    udp: true
+  - name: 新西兰+V2CROSS.COM
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 美国+缅因州
+    type: hysteria2
+    server: 72.5.43.195
+    port: 443
+    password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+    udp: true
+    sni: buch-3.turbo-tunnel.com
+    skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: "新西兰+V2CROSS.COM #2"
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🕹️68@oneclickvpnkeys
+    type: hysteria2
+    server: big2.cf-data-sync.ru
+    port: 443
+    password: a4b069f8-c87a-424a-a196-46743963f06c
+    udp: true
+    sni: big2.cf-data-sync.ru
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: "@VPsave #2"
+    type: hysteria2
+    server: dc1.evilnet.lat
+    port: 443
+    password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+    udp: true
+    sni: dc1.evilnet.lat
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: 德国+阿里云
+    type: ss
+    server: 47.254.149.216
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+  - name: 🇺🇸 美国 | USA 4
+    type: hysteria2
+    server: 179.254.186.152
+    port: 8443
+    password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+    udp: true
+    sni: portal-702s5.tokmods.top
+    skip-cert-verify: true
+    obfs: salamander
+    obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
+    type: hysteria2
+    server: 54.213.89.22
+    port: 443
+    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+    udp: true
+    sni: vk.com
+    skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: "@OutlineReleasedKey"
+    type: hysteria2
+    server: 91.211.27.231
+    port: 42848
+    password: 04920673-035c-410d-94e4-5b1469d3fb6f
+    udp: true
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: 日本2|@ripaojiedian
+    type: vless
+    server: 139.162.91.247
+    port: 443
+    uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+      short-id: 536d7739
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - name: 美国3|@ripaojiedian
+    type: vless
+    server: 172.235.32.253
+    port: 443
+    uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+      short-id: ac184496
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - name: 🚹97@v2ray_configs_pools
+    type: hysteria2
+    server: 108.181.9.242
+    port: 443
+    password: 2c366360-0333-4738-9423-6d5b378e3594
+    udp: true
+    sni: iosapps.itunes.apple.com
+    skip-cert-verify: true
+    up: 10 Mbps
+    down: 100 Mbps
+  - name: "德国+阿里云 #2"
+    type: ss
+    server: 47.254.149.88
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -298,6 +506,26 @@ proxy-groups:
       - 美国1|@ripaojiedian
       - github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇸🇬[www.v2nodes.com] vless-SG-1...
+      - 台湾1|@ripaojiedian
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - "🏳[www.v2nodes.com] vless- #2"
+      - github.com/freefq - 美国CloudFlare公司CDN节点 4
+      - "🏳[www.v2nodes.com] vless- #7"
+      - 美国 Akamai科技公司CDN网络节点
+      - 新西兰+V2CROSS.COM
+      - 美国+缅因州
+      - "新西兰+V2CROSS.COM #2"
+      - 🕹️68@oneclickvpnkeys
+      - "@VPsave #2"
+      - 德国+阿里云
+      - 🇺🇸 美国 | USA 4
+      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+      - "@OutlineReleasedKey"
+      - 日本2|@ripaojiedian
+      - 美国3|@ripaojiedian
+      - 🚹97@v2ray_configs_pools
+      - "德国+阿里云 #2"
   - name: ⚡ 自动选择
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -314,6 +542,26 @@ proxy-groups:
       - 美国1|@ripaojiedian
       - github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇸🇬[www.v2nodes.com] vless-SG-1...
+      - 台湾1|@ripaojiedian
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - "🏳[www.v2nodes.com] vless- #2"
+      - github.com/freefq - 美国CloudFlare公司CDN节点 4
+      - "🏳[www.v2nodes.com] vless- #7"
+      - 美国 Akamai科技公司CDN网络节点
+      - 新西兰+V2CROSS.COM
+      - 美国+缅因州
+      - "新西兰+V2CROSS.COM #2"
+      - 🕹️68@oneclickvpnkeys
+      - "@VPsave #2"
+      - 德国+阿里云
+      - 🇺🇸 美国 | USA 4
+      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+      - "@OutlineReleasedKey"
+      - 日本2|@ripaojiedian
+      - 美国3|@ripaojiedian
+      - 🚹97@v2ray_configs_pools
+      - "德国+阿里云 #2"
   - name: 🛑 广告拦截
     type: select
     proxies:
@@ -337,6 +585,26 @@ proxy-groups:
       - 美国1|@ripaojiedian
       - github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇸🇬[www.v2nodes.com] vless-SG-1...
+      - 台湾1|@ripaojiedian
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - "🏳[www.v2nodes.com] vless- #2"
+      - github.com/freefq - 美国CloudFlare公司CDN节点 4
+      - "🏳[www.v2nodes.com] vless- #7"
+      - 美国 Akamai科技公司CDN网络节点
+      - 新西兰+V2CROSS.COM
+      - 美国+缅因州
+      - "新西兰+V2CROSS.COM #2"
+      - 🕹️68@oneclickvpnkeys
+      - "@VPsave #2"
+      - 德国+阿里云
+      - 🇺🇸 美国 | USA 4
+      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+      - "@OutlineReleasedKey"
+      - 日本2|@ripaojiedian
+      - 美国3|@ripaojiedian
+      - 🚹97@v2ray_configs_pools
+      - "德国+阿里云 #2"
   - name: 🔒 国内服务
     type: select
     proxies: *a1
@@ -357,6 +625,26 @@ proxy-groups:
       - 美国1|@ripaojiedian
       - github.com/freefq - 美国Fastly全球Anycast节点 13
       - 🇸🇬[www.v2nodes.com] vless-SG-1...
+      - 台湾1|@ripaojiedian
+      - "🇸🇬[www.v2nodes.com] vless-SG-9... #1"
+      - "🇭🇷[www.v2nodes.com] vless-HR-1... #1"
+      - "🏳[www.v2nodes.com] vless- #2"
+      - github.com/freefq - 美国CloudFlare公司CDN节点 4
+      - "🏳[www.v2nodes.com] vless- #7"
+      - 美国 Akamai科技公司CDN网络节点
+      - 新西兰+V2CROSS.COM
+      - 美国+缅因州
+      - "新西兰+V2CROSS.COM #2"
+      - 🕹️68@oneclickvpnkeys
+      - "@VPsave #2"
+      - 德国+阿里云
+      - 🇺🇸 美国 | USA 4
+      - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+      - "@OutlineReleasedKey"
+      - 日本2|@ripaojiedian
+      - 美国3|@ripaojiedian
+      - 🚹97@v2ray_configs_pools
+      - "德国+阿里云 #2"
   - name: 🐟 漏网之鱼
     type: select
     proxies: *a2
